@@ -32,6 +32,12 @@ background-image:radial-gradient(#eadfca 1.2px,transparent 1.2px);background-siz
 .in{display:flex;gap:8px;align-items:flex-end}
 .in textarea{flex:1;resize:none;height:44px;max-height:120px;padding:10px;border:2.5px solid var(--ink);border-radius:14px;font-size:16px;font-family:inherit;background:#fffdf8}
 .in button{flex:none;width:54px;height:44px;border:3px solid var(--ink);border-radius:14px;background:var(--sun);font-family:'Mochiy Pop One';font-size:13px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.qcard{background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);padding:12px 14px;margin:6px 0 14px}
+.qcard h3{font-family:'Mochiy Pop One';font-weight:400;font-size:15px;margin:0 0 6px}
+.qcard label{display:block;font-weight:900;font-size:13px;margin:10px 0 3px}.qcard label i{font-style:normal;color:#888;font-size:11px}
+.qcard input{width:100%;padding:10px;border:2.5px solid var(--ink);border-radius:12px;font-size:16px;font-family:inherit;background:#fffdf8}
+.qcard button{width:100%;margin-top:12px;padding:11px;border:3px solid var(--ink);border-radius:14px;background:var(--sun);font-family:'Mochiy Pop One';font-size:15px;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.lockmsg{font-size:12px;color:#5f7480;text-align:center;padding:4px 0 6px}
 .err{margin:40px 20px;text-align:center;font-weight:900}
 /* 運営の画面 */
 .adm{max-width:520px;margin:0 auto;padding:16px;overflow-y:auto}
@@ -64,7 +70,7 @@ function room(r,k){
  <div class="mem">${Object.keys(ROLE).map(n=>`<span data-r="${n}"><i style="background:${ROLE[n].c}">${ROLE[n].ic}</i>${n}</span>`).join('')}</div></div>
  <div class="rule">📌 連絡先の交換や、ウルネカウネを通さないお金のやりとりはご遠慮ください。やりとりは記録に残ります。</div>
  <div id="log"></div>
- <div class="bar"><div class="quick" id="quick"></div><div class="in"><textarea id="tx" placeholder="メッセージを入力"></textarea><button id="send">送信</button></div></div>`;
+ <div class="bar"><div class="lockmsg" id="lock" style="display:none">⏳ 3人の回答がそろうまで、メッセージは送れません（運営がまとめます）</div><div class="quick" id="quick"></div><div class="in"><textarea id="tx" placeholder="メッセージを入力"></textarea><button id="send">送信</button></div></div>`;
  const log=document.getElementById('log'),tx=document.getElementById('tx');let me='',last=-1,busy=false;
  async function load(){
   if(busy)return;busy=true;
@@ -74,12 +80,17 @@ function room(r,k){
     document.getElementById('item').textContent=`出品ID：${d.item||'-'}　あなたは「${me}」`;
     document.getElementById('quick').innerHTML=(QUICK[me]||[]).map(s=>`<button type="button">${esc(s)}</button>`).join('');
     document.querySelectorAll('#quick button').forEach(b=>b.onclick=()=>{tx.value=b.textContent;tx.focus()});}
-   if(d.msgs.length!==last){last=d.msgs.length;const atBottom=log.scrollHeight-log.scrollTop-log.clientHeight<80;let prevDay='';
+   const typing=document.activeElement&&document.activeElement.closest&&document.activeElement.closest('#qc');
+   if(d.msgs.length!==last&&!typing){last=d.msgs.length;const atBottom=log.scrollHeight-log.scrollTop-log.clientHeight<80;let prevDay='';
     log.innerHTML=d.msgs.map(m=>{const day=ymd(m.t);const dh=day!==prevDay?`<div class="day">${day}</div>`:'';prevDay=day;
      if(m.role==='system')return dh+`<div class="sys"><span>${esc(m.text)}</span></div>`;
      const R=ROLE[m.role]||{ic:'💬',c:'#ddd'};
      return dh+`<div class="m ${m.role===me?'mine':''}"><div class="av" style="background:${R.c}">${R.ic}</div><div class="bd"><div class="who">${esc(m.role)}</div><div class="bb">${esc(m.text)}</div><div class="tm">${hm(m.t)}</div></div></div>`}).join('');
-    if(atBottom||last<=d.msgs.length)log.scrollTop=log.scrollHeight;}
+    if(d.questions){log.insertAdjacentHTML('beforeend',`<div class="qcard" id="qc"><h3>📝 運営からの質問（${esc(me)}さん）</h3>${d.questions.map(q=>`<label>${esc(q.label)}${q.opt?' <i>任意</i>':''}</label><input data-k="${q.k}" placeholder="${esc(q.ph)}" ${q.opt?'':'required'}>`).join('')}<button type="button" id="qa">回答する</button></div>`);
+     document.getElementById('qa').onclick=async()=>{const ans={};let ng=false;document.querySelectorAll('#qc input').forEach(i=>{ans[i.dataset.k]=i.value.trim();if(i.required&&!i.value.trim()){i.style.borderColor='#e0524f';ng=true}});if(ng)return;
+      document.getElementById('qa').textContent='送信中…';await fetch(API,{method:'POST',mode:'no-cors',body:JSON.stringify({action:'answer',r,k,ans})});last=-1;load()};}
+    log.scrollTop=log.scrollHeight;}
+   const locked=d.phase!=='free'&&me!=='運営';tx.disabled=locked;document.getElementById('send').disabled=locked;document.getElementById('lock').style.display=locked?'block':'none';document.getElementById('quick').style.display=locked?'none':'flex';
   }catch(e){}finally{busy=false}
  }
  document.getElementById('send').onclick=async()=>{const text=tx.value.trim();if(!text)return;tx.value='';
