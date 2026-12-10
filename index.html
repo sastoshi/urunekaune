@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo_512.jpg"><title>ウルネカウネ｜サーフボードマーケットプレイス</title>
+<link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700;900&family=Yomogi&display=swap" rel="stylesheet">
+<style>
+:root{--ocean:#0e4d64;--aqua:#2ec4d6;--sun:#ffb627;--sand:#fbf5ea;--ink:#123241;--pink:#ff8fa3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:'Zen Maru Gothic',sans-serif;font-weight:500;line-height:1.85;padding-bottom:84px;
+background-image:radial-gradient(#eadfca 1.2px,transparent 1.2px);background-size:22px 22px}
+h1,h2,h3{font-family:'Mochiy Pop One',sans-serif;font-weight:400;line-height:1.4;margin:0}
+.hand{font-family:'Yomogi',cursive}
+.w{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:60px 0}
+.tag{display:inline-block;font-family:'Yomogi';font-size:17px;color:var(--ocean);transform:rotate(-3deg);margin-bottom:6px}
+h2{font-size:27px;color:var(--ink);position:relative;display:inline-block}
+h2 .mk{position:relative;z-index:1}h2 svg.ul{position:absolute;left:-4px;bottom:-6px;width:calc(100% + 8px);height:16px;z-index:0}
+.lead{margin-top:12px;color:#3f5966}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px 24px 16px 22px;box-shadow:5px 5px 0 var(--ink);position:relative}
+.tape:before{content:"";position:absolute;top:-12px;left:50%;width:74px;height:22px;background:rgba(255,182,39,.75);transform:translateX(-50%) rotate(-4deg);border-radius:3px}
+.tilt-l{transform:rotate(-1.4deg)}.tilt-r{transform:rotate(1.2deg)}
+svg .ink{stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+/* hero */
+.hero{background:var(--aqua);color:var(--ink);padding:26px 0 0;overflow:hidden;position:relative;border-bottom:3px solid var(--ink)}
+.logo{font-family:'Mochiy Pop One';font-size:20px;color:#fff;-webkit-text-stroke:1px var(--ink);text-shadow:2px 2px 0 var(--ink)}
+.logo small{font-family:'Zen Maru Gothic';font-size:11px;color:var(--ink);-webkit-text-stroke:0;text-shadow:none;margin-left:6px;font-weight:900}
+.logo-wrap{text-align:center}.logo-img{width:190px;height:190px;border-radius:50%;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:#fff;object-fit:cover}
+.hero h1{font-size:34px;margin:18px 0 12px;color:#fff;text-shadow:3px 3px 0 var(--ink);-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill}
+.hero h1 span{color:var(--sun)}
+.hero p{font-size:16px;margin:0 0 20px;font-weight:700}
+.bub{display:inline-block;background:#fff;border:2.5px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:900;margin:0 6px 8px 0}
+.cta2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:16px;border-radius:16px;padding:13px 8px;border:3px solid var(--ink);cursor:pointer;font-family:'Mochiy Pop One';color:var(--ink);box-shadow:4px 4px 0 var(--ink);transition:.1s;width:100%}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.sun{background:var(--sun)}.btn.wht{background:#fff}
+.btn small{display:block;font-family:'Zen Maru Gothic';font-size:11px;font-weight:700}
+.hero .scene{display:block;width:100%;margin-top:18px}
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.cmp .card{padding:14px 12px 16px;text-align:center}
+.cmp svg{width:110px;height:96px}
+.cmp h3{font-size:16px;margin:2px 0 8px}
+.cmp ul{list-style:none;padding:0;margin:0;font-size:13.5px;text-align:left}.cmp li{padding:3px 0 3px 22px;position:relative}
+.cmp .bad li:before{content:"×";position:absolute;left:2px;color:#d9534f;font-weight:900;font-size:17px;line-height:1.5}
+.cmp .good{background:#eafcfd}.cmp .good li:before{content:"◎";position:absolute;left:0;color:var(--aqua);font-weight:900}
+.stamp{position:absolute;top:-16px;right:-8px;background:var(--pink);color:#fff;font-family:'Mochiy Pop One';font-size:12px;border:2.5px solid var(--ink);border-radius:50%;width:58px;height:58px;display:grid;place-items:center;transform:rotate(12deg);line-height:1.2;text-align:center}
+.route{margin-top:34px;padding:16px 8px 6px}.route svg{width:100%;display:block}
+/* steps */
+.tabs{display:flex;gap:8px;margin:24px 0 20px}
+.tabs button{flex:1;border:3px solid var(--ink);background:#fff;border-radius:14px;padding:9px 4px;font-family:'Mochiy Pop One';font-size:13px;color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.tabs button.on{background:var(--sun);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.steps{display:none;gap:22px}.steps.on{display:grid}
+.st{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center;padding:12px 14px}
+.st:nth-child(2){transform:rotate(1deg)}.st:nth-child(1),.st:nth-child(3){transform:rotate(-.8deg)}
+.st svg{width:86px;height:80px}
+.st b{display:block;font-family:'Mochiy Pop One';font-weight:400;font-size:15px}.st p{margin:2px 0 0;font-size:13.5px;color:#4b6470}
+.num{position:absolute;top:-14px;left:-10px;width:34px;height:34px;border-radius:50%;background:var(--aqua);border:3px solid var(--ink);color:#fff;font-family:'Mochiy Pop One';display:grid;place-items:center;font-size:15px}
+.down{display:block;margin:-16px auto -16px;width:30px;height:26px}
+/* money */
+.money{margin-top:26px;padding:16px 8px;background:#fff}
+.money svg{width:100%;display:block}
+.price{text-align:center;margin-top:18px;padding:14px 12px}
+.price .big{font-family:'Mochiy Pop One';font-size:24px;color:var(--ocean)}
+.note{font-size:12px;color:#5f7480}
+/* safety */
+.safe{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.safe .card{padding:12px 10px 14px;text-align:center;font-size:12.5px}
+.safe .card:nth-child(odd){transform:rotate(-1.2deg)}.safe .card:nth-child(even){transform:rotate(1deg)}
+.safe svg{width:72px;height:66px}.safe b{display:block;font-family:'Mochiy Pop One';font-weight:400;font-size:14px;margin:2px 0}
+/* form */
+.formbox{padding:24px 18px;margin-top:24px;background:#fff}
+.prog{display:flex;gap:8px;margin-bottom:14px}.prog span{flex:1;height:10px;border-radius:99px;background:#eee4d2;border:2px solid var(--ink)}.prog span.on{background:var(--aqua)}
+.meta{font-family:'Yomogi';font-size:16px;color:var(--ocean)}
+.role{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0}
+.role label{border:3px solid var(--ink);border-radius:14px;padding:10px;text-align:center;font-family:'Mochiy Pop One';cursor:pointer;font-size:14px;background:#fff}
+.role input{display:none}.role label:has(input:checked){background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
+.f label.l{display:block;font-weight:900;font-size:14px;margin:14px 0 4px}.f label.l i{font-style:normal;color:#d9534f;font-size:11px;margin-left:4px}
+.f input:not([type=radio]):not([type=checkbox]),.f select,.f textarea{width:100%;padding:12px;border:2.5px solid var(--ink);border-radius:12px;font-size:16px;font-family:inherit;background:#fffdf8}
+.f input:focus,.f select:focus,.f textarea:focus{outline:3px solid var(--aqua)}
+.page{display:none}.page.on{display:block}
+.agree{display:flex;gap:8px;font-size:13px;margin-top:16px}.agree input{margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 2fr;gap:10px;margin-top:18px}
+.kyc{background:#eafcfd;border:2px dashed var(--ocean);border-radius:14px;padding:10px 12px;font-size:13px;margin-top:14px}
+.msg{font-weight:900;color:var(--ocean);margin-top:12px;text-align:center}
+.only{display:none}
+/* faq */
+details{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:12px 16px;margin-top:12px;box-shadow:3px 3px 0 var(--ink)}
+summary{font-weight:900;cursor:pointer;list-style:none;position:relative;padding-right:26px}summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";position:absolute;right:0;color:var(--ocean);font-family:'Mochiy Pop One'}
+details[open] summary:after{content:"－"}details p{margin:8px 0 0;font-size:14px;color:#4b6470}
+footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padding:30px 22px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(251,245,234,.97);border-top:3px solid var(--ink);padding:10px 14px;z-index:9}
+.sticky .cta2{max-width:720px;margin:0 auto}.sticky .btn{padding:10px 6px;font-size:14px}
+@media(min-width:760px){.hero h1{font-size:46px}h2{font-size:32px}}
+</style></head><body>
+
+<!-- 共通のキャラクター・手描き風フィルター -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter>
+<marker id="ah" viewBox="0 0 12 12" refX="7" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2 L9 6 L2 10" fill="none" stroke="#123241" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<symbol id="face" viewBox="0 0 40 24"><circle cx="12" cy="8" r="3" fill="#123241"/><circle cx="28" cy="8" r="3" fill="#123241"/><path d="M16 14 Q20 18.5 24 14" fill="none" stroke="#123241" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="6" cy="15" rx="4" ry="2.6" fill="#ff8fa3" opacity=".8"/><ellipse cx="34" cy="15" rx="4" ry="2.6" fill="#ff8fa3" opacity=".8"/></symbol>
+<symbol id="board" viewBox="0 0 100 100"><g transform="rotate(-32 50 50)"><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M50 3 C72 22 72 80 50 97 C28 80 28 22 50 3Z" fill="#fff"/><path d="M50 10 V90" stroke="#2ec4d6" stroke-width="6" stroke-linecap="round"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M44 90 L50 99 L56 90" fill="#ffb627"/></g><use href="#face" x="30" y="38" width="40" height="24"/></symbol>
+<symbol id="van" viewBox="0 0 130 96"><g><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M22 14 Q60 2 98 14 L96 20 Q60 10 24 20Z" fill="#ffb627"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M8 66 V38 Q8 24 22 24 H82 Q96 24 106 40 L120 56 V66 Q120 74 112 74 H16 Q8 74 8 66Z" fill="#fff"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M84 30 Q94 30 102 46 H84Z" fill="#bff1f6"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="18" y="32" width="24" height="16" rx="5" fill="#bff1f6"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="48" y="32" width="28" height="16" rx="5" fill="#bff1f6"/><path d="M10 58 H118" stroke="#2ec4d6" stroke-width="6"/><use href="#face" x="88" y="52" width="28" height="17"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="32" cy="76" r="11" fill="#123241"/><circle cx="32" cy="76" r="4" fill="#fff"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="96" cy="76" r="11" fill="#123241"/><circle cx="96" cy="76" r="4" fill="#fff"/></g></symbol>
+<symbol id="kid" viewBox="0 0 80 100"><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M12 98 Q12 62 40 62 Q68 62 68 98Z" fill="currentColor"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="40" cy="38" r="22" fill="#ffe1c6"/><path d="M19 34 Q22 14 40 14 Q60 14 61 34 Q50 24 34 26 Q26 27 19 34Z" fill="#123241"/><use href="#face" x="22" y="36" width="36" height="22"/></symbol>
+<symbol id="sun" viewBox="0 0 100 100"><g stroke="#123241" stroke-width="3.2" stroke-linecap="round"><path d="M50 4v12M50 84v12M4 50h12M84 50h12M17 17l9 9M74 74l9 9M17 83l9-9M74 26l9-9"/></g><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="50" cy="50" r="26" fill="#ffb627"/><use href="#face" x="30" y="44" width="40" height="24"/></symbol>
+<symbol id="sparkle" viewBox="0 0 20 20"><path d="M10 1 Q11 9 19 10 Q11 11 10 19 Q9 11 1 10 Q9 9 10 1Z" fill="#fff" stroke="#123241" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="squig" viewBox="0 0 200 16" preserveAspectRatio="none"><path d="M3 10 C30 4 50 14 80 8 S140 4 197 9" fill="none" stroke="#ffb627" stroke-width="9" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<header class="hero"><div class="w">
+<div class="logo-wrap"><img src="logo_512.jpg" alt="ウルネカウネ サーフボードマーケットプレイス" class="logo-img"></div>
+<h1>そのボード、<br>次の大会で<span>届けます。</span></h1>
+<p>大きくて送りにくいサーフボードを、<br>同じ大会に行くサーファーが運ぶ。<br>新しい個人間売買のかたちです。</p>
+<div><span class="bub">🏁 大会カレンダー連動</span><span class="bub">🔒 代金はお預かり</span><span class="bub">📦 梱包いらず</span></div>
+<div class="cta2" style="margin-top:12px"><a class="btn sun" href="#entry" data-role="出品">ボードを出品<small>出品は無料</small></a><a class="btn wht" href="#entry" data-role="運び手">運び手になる<small>実費を分担</small></a></div>
+</div>
+<svg class="scene" viewBox="0 0 720 230" aria-hidden="true"><g filter="url(#rough)">
+<use href="#sun" x="580" y="6" width="104" height="104"/>
+<use href="#sparkle" x="80" y="30" width="22" height="22"/><use href="#sparkle" x="520" y="96" width="16" height="16"/><use href="#sparkle" x="300" y="16" width="18" height="18"/>
+<path d="M120 40 q14-10 28 0 q14-10 28 0" stroke="#123241" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<use href="#van" x="230" y="44" width="210" height="155"/>
+<path d="M0 182 C50 160 90 196 140 178 S230 160 280 182 S380 198 430 178 S520 160 580 182 S670 196 720 176 V230 H0Z" fill="#fff" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 206 C60 190 110 216 170 202 S290 190 350 206 S470 218 530 202 S650 192 720 204 V230 H0Z" fill="#fbf5ea"/>
+<use href="#board" x="70" y="118" width="80" height="80"/><use href="#board" x="560" y="122" width="74" height="74"/>
+</g></svg></header>
+
+<section><div class="w">
+<span class="tag">〜 こんなこと、ありませんか？ 〜</span><br>
+<h2><span class="mk">ボードを送るのって大変…</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<p class="lead">だから、運ぶのは<b>「どうせ大会に行く人」</b>の車の空きスペース。</p>
+<div class="cmp">
+<div class="card bad tilt-l"><svg viewBox="0 0 110 96" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="20" y="30" width="70" height="52" rx="6" fill="#e9c48e"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M20 44 H90" fill="none"/><circle cx="44" cy="58" r="3" fill="#123241"/><circle cx="66" cy="58" r="3" fill="#123241"/><path d="M48 70 Q55 64 62 70" fill="none" stroke="#123241" stroke-width="2.4" stroke-linecap="round"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M92 22 Q98 32 92 36 Q86 32 92 22Z" fill="#9be3ee"/><text x="14" y="22" font-family="Yomogi" font-size="15" fill="#d9534f">高い…</text></svg>
+<h3>ふつうの配送</h3><ul><li>大きい板は送料が高い</li><li>梱包がめんどう</li><li>輸送中の破損が心配</li></ul></div>
+<div class="card good tilt-r"><span class="stamp">これ<br>だ！</span><svg viewBox="0 0 110 96" filter="url(#rough)"><use href="#van" x="4" y="14" width="102" height="76"/></svg>
+<h3>モッテクネ</h3><ul><li>サーファーが手で運ぶ</li><li>梱包いらず</li><li>会場で顔を見て手渡し</li></ul></div>
+</div>
+<div class="card route tape"><svg viewBox="0 0 680 210" font-family="Mochiy Pop One" text-anchor="middle"><g filter="url(#rough)">
+<path d="M95 80 C170 20 200 20 238 60" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 9" marker-end="url(#ah)"/>
+<path d="M330 70 C380 120 410 120 440 80" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 9" marker-end="url(#ah)"/>
+<path d="M520 60 C550 20 570 20 592 60" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 9" marker-end="url(#ah)"/>
+<use href="#kid" x="40" y="54" width="80" height="100" style="color:#ffb627"/>
+<use href="#van" x="226" y="64" width="120" height="88"/>
+<g><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M468 150 V58" fill="none"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M470 58 H510 L500 72 L510 86 H470Z" fill="#2ec4d6"/><ellipse cx="468" cy="152" rx="26" ry="6" fill="#123241" opacity=".15"/></g>
+<use href="#kid" x="582" y="54" width="80" height="100" style="color:#2ec4d6"/>
+<use href="#board" x="618" y="40" width="54" height="54"/>
+</g>
+<g font-size="20" fill="#123241"><text x="80" y="182">売り手</text><text x="286" y="182">モッテクヒト</text><text x="476" y="182">大会会場</text><text x="622" y="182">買い手</text></g>
+<g font-family="Yomogi" font-size="20" fill="#0e4d64"><text x="168" y="22">預けて</text><text x="390" y="134">大会へGO!</text><text x="556" y="18">手渡し</text></g>
+</svg></div>
+</div></section>
+
+<section><div class="w">
+<span class="tag">〜 使い方 〜</span><br>
+<h2><span class="mk">かんたん3ステップ</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<div class="tabs"><button class="on" data-s="s1">出品する人</button><button data-s="s2">運ぶ人</button><button data-s="s3">買う人</button></div>
+<div class="steps on" id="s1">
+<div class="card st"><span class="num">1</span><svg viewBox="0 0 86 80" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="12" y="22" width="62" height="44" rx="10" fill="#2ec4d6"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="30" y="12" width="24" height="12" rx="4" fill="#2ec4d6"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="43" cy="44" r="13" fill="#fff"/><circle cx="43" cy="44" r="5" fill="#123241"/><use href="#sparkle" x="64" y="6" width="16" height="16"/></svg><div><b>写真を撮って出品</b><p>表・裏・傷の写真と希望価格を入れるだけ。</p></div></div>
+<div class="card st"><span class="num">2</span><svg viewBox="0 0 86 80" filter="url(#rough)"><use href="#van" x="2" y="10" width="82" height="62"/></svg><div><b>モッテクヒトに渡す</b><p>近くの運び手が受け取り、写真で記録します。</p></div></div>
+<div class="card st"><span class="num">3</span><svg viewBox="0 0 86 80" filter="url(#rough)"><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="43" cy="42" r="26" fill="#ffb627"/><text x="43" y="52" text-anchor="middle" font-family="Mochiy Pop One" font-size="26" fill="#123241">¥</text><use href="#sparkle" x="66" y="8" width="16" height="16"/><use href="#sparkle" x="6" y="52" width="12" height="12"/></svg><div><b>3営業日以内に入金</b><p>買い手の「受け取りました」のあと、お振込み。</p></div></div></div>
+<div class="steps" id="s2">
+<div class="card st"><span class="num">1</span><svg viewBox="0 0 86 80" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="10" y="16" width="66" height="48" rx="8" fill="#fff"/><use href="#kid" x="14" y="22" width="30" height="38" style="color:#2ec4d6"/><path d="M50 32h18M50 42h18M50 52h12" stroke="#123241" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><div><b>登録と本人確認</b><p>オンライン本人確認（外部サービス）で安心。</p></div></div>
+<div class="card st"><span class="num">2</span><svg viewBox="0 0 86 80" filter="url(#rough)"><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M26 72 V12" fill="none"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M28 12 H70 L60 26 L70 40 H28Z" fill="#ffb627"/><text x="48" y="31" text-anchor="middle" font-family="Mochiy Pop One" font-size="11" fill="#123241">GO</text></svg><div><b>行く大会を登録</b><p>空いている本数を入れると、運ぶ依頼が届きます。</p></div></div>
+<div class="card st"><span class="num">3</span><svg viewBox="0 0 86 80" filter="url(#rough)"><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M14 52 Q28 36 44 44 L60 40 Q70 40 66 48 L50 54" fill="#ffe1c6"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="56" cy="26" r="14" fill="#ffb627"/><text x="56" y="32" text-anchor="middle" font-family="Mochiy Pop One" font-size="15" fill="#123241">¥</text></svg><div><b>会場で渡して、分担を受け取る</b><p>燃料代・高速代の一部を分担。1本あたり上限6,000円。</p></div></div></div>
+<div class="steps" id="s3">
+<div class="card st"><span class="num">1</span><svg viewBox="0 0 86 80" filter="url(#rough)"><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="38" cy="36" r="20" fill="#bff1f6"/><path stroke="#123241" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M53 51 L70 68" fill="none"/><use href="#board" x="22" y="20" width="32" height="32"/></svg><div><b>行く大会で受け取れる板を探す</b><p>価格はぜんぶ「モッテクネ込み」で表示。</p></div></div>
+<div class="card st"><span class="num">2</span><svg viewBox="0 0 86 80" filter="url(#rough)"><path stroke="#123241" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M28 36 V26 a15 15 0 0 1 30 0 V36" fill="none"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="18" y="34" width="50" height="38" rx="10" fill="#ffb627"/><use href="#face" x="27" y="46" width="32" height="19"/></svg><div><b>代金はウルネカウネが預かる</b><p>受け取るまで、売り手には渡りません。</p></div></div>
+<div class="card st"><span class="num">3</span><svg viewBox="0 0 86 80" filter="url(#rough)"><use href="#kid" x="10" y="8" width="54" height="68" style="color:#2ec4d6"/><use href="#board" x="44" y="4" width="40" height="40"/><use href="#sparkle" x="4" y="6" width="14" height="14"/></svg><div><b>会場で受け取って完了</b><p>「受け取りました」を押すだけ。7日で自動的に完了。</p></div></div></div>
+<div style="margin-top:26px"><a class="btn sun" href="#entry">いますぐ先行登録する →</a></div>
+</div></section>
+
+<section><div class="w">
+<span class="tag">〜 お金のこと 〜</span><br>
+<h2><span class="mk">お金の流れもまる見え</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<p class="lead">たとえば、板代80,000円のボードなら…</p>
+<div class="card money tilt-l"><svg viewBox="0 0 660 380" font-family="Mochiy Pop One" text-anchor="middle"><g filter="url(#rough)">
+<use href="#kid" x="40" y="6" width="70" height="88" style="color:#2ec4d6"/>
+<rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="130" y="18" width="240" height="66" rx="20" fill="#fff"/><text x="250" y="46" font-size="18" fill="#123241">買い手がお支払い</text><text x="250" y="72" font-size="28" fill="#0e4d64">86,000円</text>
+<path d="M370 60 C430 70 450 100 440 140" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#ah)"/>
+<rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="300" y="148" width="250" height="78" rx="22" fill="#2ec4d6"/><text x="425" y="182" font-size="19" fill="#fff">ウルネカウネが預かる</text><text x="425" y="208" font-family="Yomogi" font-size="17" fill="#123241">受け取るまで、しっかり保管</text>
+<path d="M330 222 C260 250 150 250 120 290" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#ah)"/><path d="M425 226 C420 250 400 266 380 292" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#ah)"/><path d="M520 222 C560 250 580 262 590 292" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#ah)"/>
+<rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="24" y="298" width="190" height="70" rx="18" fill="#fff" transform="rotate(-2 119 333)"/><text x="119" y="326" font-size="17" fill="#123241">売り手へ</text><text x="119" y="354" font-size="26" fill="#0e4d64">76,000円</text>
+<rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="250" y="298" width="190" height="70" rx="18" fill="#fff" transform="rotate(1.5 345 333)"/><text x="345" y="326" font-size="17" fill="#123241">モッテクヒトへ</text><text x="345" y="354" font-size="26" fill="#0e4d64">6,000円</text>
+<rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="472" y="298" width="170" height="70" rx="18" fill="#ffb627" transform="rotate(-1.5 557 333)"/><text x="557" y="326" font-size="17" fill="#123241">手数料（税込）</text><text x="557" y="354" font-size="26" fill="#123241">4,000円</text>
+<use href="#sparkle" x="600" y="130" width="22" height="22"/><use href="#sparkle" x="40" y="150" width="16" height="16"/>
+<text x="150" y="170" font-family="Yomogi" font-size="20" fill="#0e4d64" transform="rotate(-6 150 170)">安心の預かり方式！</text>
+</g></svg></div>
+<div class="card price tilt-r"><span class="note">一覧ではこう表示されます</span><br><span class="big">モッテクネ込み 86,000円</span><br><span class="note">手数料は板代の5%（上限5,000円）を売り手が負担。運ぶ分担は燃料代・高速代の一部（実費の分担）で、エリアと会場で決まります。</span></div>
+</div></section>
+
+<section><div class="w">
+<span class="tag">〜 安心のしくみ 〜</span><br>
+<h2><span class="mk">はじめてでも安心</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<div class="safe">
+<div class="card"><svg viewBox="0 0 72 66" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="6" y="12" width="60" height="42" rx="8" fill="#fff"/><use href="#kid" x="10" y="16" width="26" height="34" style="color:#ffb627"/><path d="M42 26h16M42 34h16M42 42h10" stroke="#123241" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><b>本人確認</b>運び手は外部の専門サービスで確認。身分証の画像は保管しません</div>
+<div class="card"><svg viewBox="0 0 72 66" filter="url(#rough)"><path stroke="#123241" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M24 30 V22 a12 12 0 0 1 24 0 V30" fill="none"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="14" y="28" width="44" height="32" rx="9" fill="#2ec4d6"/><use href="#face" x="22" y="38" width="28" height="17"/></svg><b>代金のお預かり</b>受け取りの確認まで、代金は動きません</div>
+<div class="card"><svg viewBox="0 0 72 66" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="8" y="18" width="56" height="40" rx="9" fill="#ffb627"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="26" y="10" width="20" height="10" rx="3" fill="#ffb627"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="36" cy="38" r="12" fill="#fff"/><use href="#face" x="28" y="34" width="16" height="10"/></svg><b>写真で記録</b>受け取り・受け渡しのたびに状態を撮影</div>
+<div class="card"><svg viewBox="0 0 72 66" filter="url(#rough)"><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M36 6 L44 24 L63 26 L49 39 L53 58 L36 48 L19 58 L23 39 L9 26 L28 24Z" fill="#ffb627"/><use href="#face" x="24" y="30" width="24" height="14"/></svg><b>評価</b>取引ごとの評価で、信頼が見える</div>
+</div></div></section>
+
+<section id="entry"><div class="w">
+<span class="tag">〜 いまだけ 〜</span><br>
+<h2><span class="mk">先行登録（無料・約1分）</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<p class="lead">サービス開始の前に、出品者と運び手を募集しています。登録後、LINEでご案内します。</p>
+<div class="card formbox"><form class="f" id="f">
+<div class="prog"><span class="on"></span><span></span></div>
+<div class="page on" data-p="1"><div class="meta">STEP 1 / 2　あなたについて</div>
+<div class="role"><label><input type="radio" name="type" value="出品" checked>🏄 出品したい</label><label><input type="radio" name="type" value="運び手">🚐 運べる</label></div>
+<label class="l">お名前<i>必須</i></label><input name="name" required autocomplete="name" placeholder="運び手の方は本名">
+<label class="l">LINEの表示名<i>必須</i></label><input name="contact" required>
+<label class="l">エリア<i>必須</i></label><select name="area" required id="area"></select>
+<div class="row2" style="grid-template-columns:1fr"><button type="button" class="btn sun" id="next">次へ（あと1ステップ）</button></div></div>
+<div class="page" data-p="2">
+<div class="only sell"><div class="meta">STEP 2 / 2　ボードについて</div>
+<label class="l">ボードの種類<i>必須</i></label><select name="kind"><option value="">選んでください</option><option>ショート</option><option>ロング</option><option>ファン</option><option>ボディボード</option><option>その他</option></select>
+<label class="l">希望価格（板代・円）<i>必須</i></label><input name="price" type="number" inputmode="numeric" min="1000">
+<label class="l">サイズ・ブランド・状態</label><textarea name="condition" rows="3" placeholder="例：5'10 30L／〇〇／小傷あり"></textarea>
+<label class="l">写真（任意・最大4枚）</label><input type="file" name="photos" accept="image/*" multiple><div class="note">あとからLINEで送ってもOKです。</div></div>
+<div class="only carry"><div class="meta">STEP 2 / 2　運べる条件</div>
+<label class="l">車種（ボードを積めるか）<i>必須</i></label><input name="car" placeholder="例：ハイエース／ルーフキャリアあり">
+<label class="l">運べる本数</label><select name="capacity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+<label class="l">よく行く大会・会場</label><input name="place">
+<div class="kyc">🪪 登録後、オンライン本人確認（外部サービス）のご案内をLINEでお送りします。確認が終わるまで運ぶ依頼はお送りしません。</div></div>
+<label class="agree"><input type="checkbox" required><span>利用の条件（手数料、代金のお預かり、7日で自動的に完了、運ぶ分担は実費の分担であること）に同意します</span></label>
+<div class="row2"><button type="button" class="btn wht" id="back">戻る</button><button class="btn sun">登録する</button></div></div>
+<div class="msg"></div></form></div>
+<p style="text-align:center;margin-top:18px"><a class="btn wht" href="sell.html" style="display:inline-block;width:auto;padding:10px 20px">📷 写真と説明を自分で作って出品する →</a></p>
+</div></section>
+
+<section><div class="w">
+<span class="tag">〜 Q&amp;A 〜</span><br><h2><span class="mk">よくある質問</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<details><summary>出品にお金はかかりますか？</summary><p>出品は無料です。売れたときだけ、板代の5%（上限5,000円・税込）の手数料がかかります。</p></details>
+<details><summary>いつから使えますか？</summary><p>現在は先行登録の受付中です。開始のご案内はLINEでお送りします。</p></details>
+<details><summary>受け取れない大会のときは？</summary><p>受け渡しの大会・場所が合う取引だけを組み合わせます。合わない場合は取引は成立しません。</p></details>
+<details><summary>運ぶ人に報酬は出ますか？</summary><p>報酬ではなく、燃料代・高速代など実際にかかった費用の一部を分担していただく形です（1本あたり上限6,000円）。</p></details>
+<details><summary>板が傷ついていたら？</summary><p>受け取り時・受け渡し時に写真で状態を記録します。取り扱いの詳しいルールは開始までにお知らせします。</p></details>
+<details><summary>受け取りボタンを押し忘れたら？</summary><p>受け渡しから7日たつと自動的に完了になります。それまでに連絡があれば保留にします。</p></details>
+</div></section>
+
+<footer>サーフボードマーケットプレイス ウルネカウネ<br>いただいた情報は、ご案内・取引の連絡・本人確認にだけ使います。</footer>
+<div class="sticky"><div class="cta2"><a class="btn sun" href="#entry" data-role="出品">ボードを出品</a><a class="btn wht" href="#entry" data-role="運び手">運び手になる</a></div></div>
+
+<script>
+const ENDPOINT="https://script.google.com/macros/s/AKfycbwgof5hx_97OAoWvyB23C4QADH8XCW-kzmSDdKM1qc6SGKFuQWTjMxulZL2KyXpeUwZ/exec";
+const areas=["千葉","神奈川（湘南）","静岡","愛知","三重","宮崎","北海道","東北太平洋","東北日本海","茨城","新潟北陸","関西","四国東","四国西","九州北","鹿児島","沖縄","その他・全国"];
+area.innerHTML='<option value="">選んでください</option>'+areas.map(a=>`<option>${a}</option>`).join('');
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button,.steps').forEach(e=>e.classList.remove('on'));b.classList.add('on');document.getElementById(b.dataset.s).classList.add('on')});
+const f=document.getElementById('f'),pages=f.querySelectorAll('.page'),bars=f.querySelectorAll('.prog span');
+const role=()=>f.type.value;
+function go(n){pages.forEach(p=>p.classList.toggle('on',p.dataset.p==n));bars.forEach((b,i)=>b.classList.toggle('on',i<n));
+const s=role()==='出品';f.querySelector('.sell').style.display=s?'block':'none';f.querySelector('.carry').style.display=s?'none':'block';
+f.kind.required=s;f.price.required=s;f.car.required=!s;}
+document.querySelectorAll('[data-role]').forEach(a=>a.addEventListener('click',()=>{f.querySelector(`input[value="${a.dataset.role}"]`).checked=true;go(1)}));
+next.onclick=()=>{for(const el of pages[0].querySelectorAll('[required]')){if(!el.reportValidity())return}go(2)};
+back.onclick=()=>go(1);
+const toB64=x=>new Promise(r=>{const fr=new FileReader();fr.onload=()=>r({name:x.name,type:x.type,data:fr.result.split(',')[1]});fr.readAsDataURL(x)});
+f.onsubmit=async e=>{e.preventDefault();const m=f.querySelector('.msg');m.textContent='送信中…';
+const d={};new FormData(f).forEach((v,k)=>{if(!(v instanceof File))d[k]=v});
+if(role()==='出品'){d.photos=await Promise.all([...f.photos.files].slice(0,4).map(toB64))}
+try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});m.textContent='登録ありがとうございます！LINEでご案内します 🏄';f.reset();go(1)}catch(err){m.textContent='送れませんでした。時間をおいてもう一度お試しください。'}};
+</script></body></html>

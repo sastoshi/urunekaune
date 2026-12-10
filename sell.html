@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo_512.jpg"><title>出品する｜ウルネカウネ</title>
+<link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700;900&family=Yomogi&display=swap" rel="stylesheet">
+<style>
+:root{--ocean:#0e4d64;--aqua:#2ec4d6;--sun:#ffb627;--sand:#fbf5ea;--ink:#123241;--pink:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--sand);color:var(--ink);font-family:'Zen Maru Gothic',sans-serif;font-weight:500;line-height:1.7;padding-bottom:110px}
+.top{position:sticky;top:0;z-index:5;background:var(--aqua);border-bottom:3px solid var(--ink);display:flex;align-items:center;gap:10px;padding:8px 14px}
+.top img{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:#fff}
+.top b{font-family:'Mochiy Pop One';font-weight:400;color:#fff;text-shadow:2px 2px 0 var(--ink);font-size:18px}
+.w{max-width:560px;margin:0 auto;padding:14px}
+.box{background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);padding:14px;margin-top:18px}
+h2{font-family:'Mochiy Pop One';font-weight:400;font-size:17px;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+h2 .n{width:26px;height:26px;border-radius:50%;background:var(--sun);border:2.5px solid var(--ink);display:grid;place-items:center;font-size:13px}
+.hint{font-family:'Yomogi';color:var(--ocean);font-size:15px;margin:0 0 8px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.shot{aspect-ratio:1;border:2.5px dashed #9fb7c0;border-radius:14px;display:grid;place-items:center;text-align:center;font-size:11.5px;font-weight:900;color:#5f7480;position:relative;overflow:hidden;cursor:pointer;background:#fffdf8}
+.shot.req:after{content:"必須";position:absolute;top:4px;right:4px;background:var(--pink);color:#fff;font-size:9px;padding:0 5px;border-radius:6px}
+.shot svg{width:34px;height:34px;display:block;margin:0 auto 2px}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.has{border-style:solid;border-color:var(--ink)}.shot .x{position:absolute;top:3px;left:3px;z-index:2;background:var(--ink);color:#fff;width:22px;height:22px;border-radius:50%;font-size:13px;display:none;place-items:center}
+.shot.has .x{display:grid}.shot input{display:none}
+label.l{display:block;font-weight:900;font-size:14px;margin:12px 0 4px}label.l i{font-style:normal;color:var(--pink);font-size:11px;margin-left:4px}
+input[type=text],input[type=number],select,textarea{width:100%;padding:11px;border:2.5px solid var(--ink);border-radius:12px;font-size:16px;font-family:inherit;background:#fffdf8}
+textarea{min-height:150px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.unit{position:relative}.unit span{position:absolute;right:10px;top:12px;font-size:13px;color:#5f7480;font-weight:900}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips label{cursor:pointer}.chips input{display:none}
+.chips span{display:inline-block;border:2.5px solid var(--ink);border-radius:99px;padding:5px 11px;font-size:13px;font-weight:900;background:#fff}
+.chips input:checked+span{background:var(--sun);box-shadow:2px 2px 0 var(--ink)}
+.mini{font-size:12px;color:#5f7480}
+.tbtn{border:2.5px solid var(--ink);background:#eafcfd;border-radius:10px;padding:6px 10px;font-family:inherit;font-weight:900;font-size:13px;cursor:pointer;margin-top:6px}
+.calc{margin-top:10px;border-top:2px dashed #cfdde2;padding-top:8px;font-size:14px}
+.calc div{display:flex;justify-content:space-between}.calc .get{font-family:'Mochiy Pop One';font-size:20px;color:var(--ocean)}
+.prev{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center}
+.prev .ph{aspect-ratio:1;border-radius:14px;border:2.5px solid var(--ink);background:#eafcfd center/cover;display:grid;place-items:center;font-size:12px;color:#5f7480}
+.prev .t{font-weight:900}.prev .p{font-family:'Mochiy Pop One';color:var(--pink);font-size:17px}
+.foot{position:fixed;left:0;right:0;bottom:0;background:rgba(251,245,234,.97);border-top:3px solid var(--ink);padding:10px 14px}
+.btn{display:block;width:100%;max-width:560px;margin:0 auto;padding:13px;border:3px solid var(--ink);border-radius:16px;background:var(--sun);font-family:'Mochiy Pop One';font-size:17px;color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer}
+.btn:disabled{opacity:.5}
+.agree{display:flex;gap:8px;font-size:13px;margin-top:12px}.agree input{margin-top:5px}
+.msg{text-align:center;font-weight:900;color:var(--ocean);margin-top:10px}
+.done{display:none;text-align:center;padding:40px 10px}.done h2{justify-content:center;font-size:22px}
+</style></head><body>
+<div class="top"><img src="logo_512.jpg" alt=""><b>ボードを出品する</b></div>
+<form class="w" id="f">
+
+<div class="box"><h2><span class="n">1</span>写真をとる</h2>
+<p class="hint">明るい屋外で、ボード全体が入るように撮ると売れやすい！</p>
+<div class="shots" id="shots"></div>
+<p class="mini">1枚目が一覧の顔になります。傷やリペアは寄りで撮ると安心してもらえます。</p></div>
+
+<div class="box"><h2><span class="n">2</span>ボードのこと</h2>
+<label class="l">種類<i>必須</i></label>
+<div class="chips" id="kind"></div>
+<label class="l">長さ<i>必須</i></label>
+<div class="row"><div class="unit"><input type="number" id="ft" min="3" max="12" placeholder="5" required><span>ft</span></div><div class="unit"><input type="number" id="inch" min="0" max="11" placeholder="10"><span>in</span></div></div>
+<label class="l">幅・厚さ・容量（わかる分だけ）</label>
+<div class="row3"><input type="text" id="wd" placeholder='幅 19 1/4"'><input type="text" id="th" placeholder='厚 2 7/16"'><div class="unit"><input type="number" id="vol" step="0.1" placeholder="30"><span>L</span></div></div>
+<div class="row"><div><label class="l">ブランド</label><input type="text" id="brand" placeholder="例：〇〇Surfboards"></div><div><label class="l">シェイパー・モデル</label><input type="text" id="model"></div></div>
+<label class="l">フィン</label>
+<div class="chips" id="fin"></div></div>
+
+<div class="box"><h2><span class="n">3</span>状態</h2>
+<div class="chips" id="grade"></div>
+<label class="l">リペア歴</label>
+<div class="chips" id="repair"></div></div>
+
+<div class="box"><h2><span class="n">4</span>タイトルと説明</h2>
+<label class="l">タイトル<i>必須</i></label><input type="text" id="title" maxlength="40" placeholder="自動で入ります（直してOK）">
+<label class="l">説明文<i>必須</i></label><textarea id="desc" placeholder="「ひな形を入れる」を押すと、上の内容から説明文を作ります"></textarea>
+<button type="button" class="tbtn" id="tpl">✏️ ひな形を入れる</button> <span class="mini">入力した内容から自動で作ります</span></div>
+
+<div class="box"><h2><span class="n">5</span>受け渡しとエリア</h2>
+<label class="l">あなたのエリア<i>必須</i></label><select id="area" required></select>
+<label class="l">渡せる大会・場所（任意）</label><input type="text" id="place" placeholder="例：12月の一宮の大会">
+<div class="row"><div><label class="l">お名前<i>必須</i></label><input type="text" id="name" required></div><div><label class="l">LINEの表示名<i>必須</i></label><input type="text" id="contact" required></div></div></div>
+
+<div class="box"><h2><span class="n">6</span>価格</h2>
+<label class="l">板代<i>必須</i></label><div class="unit"><input type="number" id="price" min="1000" step="500" placeholder="80000" required><span>円</span></div>
+<div class="calc"><div><span>手数料（5%・上限5,000円・税込）</span><span id="fee">−</span></div><div><span>あなたの受け取り</span><span class="get" id="get">−</span></div>
+<p class="mini">買い手には「モッテクネ込み」で表示されます（運ぶ分担は、組み合わせが決まってから、エリアと会場で決まります）。</p></div></div>
+
+<div class="box"><h2>👀 一覧での見え方</h2>
+<div class="prev"><div class="ph" id="pv-ph">写真</div><div><div class="t" id="pv-t">タイトル</div><div class="mini" id="pv-s">−</div><div class="p" id="pv-p">モッテクネ込み −</div></div></div>
+<label class="agree"><input type="checkbox" id="ok" required><span>手数料、代金のお預かり、7日で自動的に完了、禁止事項に同意します</span></label>
+<p class="mini">※「〜」の部分は、運ぶ分担（最大6,000円）が決まると確定します。</p><div class="msg" id="msg"></div></div>
+</form>
+<div class="done w" id="done"><h2>🏄 出品を受け付けました！</h2><p>内容を確認して、LINEでご連絡します。<br>掲載までしばらくお待ちください。</p></div>
+<div class="foot"><button class="btn" id="go" form="f">出品する</button></div>
+
+<script>
+const ENDPOINT="https://script.google.com/macros/s/AKfycbwgof5hx_97OAoWvyB23C4QADH8XCW-kzmSDdKM1qc6SGKFuQWTjMxulZL2KyXpeUwZ/exec";
+const $=id=>document.getElementById(id);
+const chips=(id,name,arr,def)=>$(id).innerHTML=arr.map(v=>`<label><input type="radio" name="${name}" value="${v}" ${v===def?'checked':''}><span>${v}</span></label>`).join('');
+chips('kind','kind',['ショート','ミッドレングス','ファン','ロング','フィッシュ','ボディボード','その他']);
+chips('fin','fin',['トライ','クアッド','ツイン','シングル','2+1','フィン付き','フィンなし']);
+chips('grade','grade',['新品・未使用','未使用に近い','目立った傷なし','やや傷あり','傷・へこみあり','全体的に状態が悪い']);
+chips('repair','repair',['なし','あり（小）','あり（大）','わからない']);
+const areas=["千葉","神奈川（湘南）","静岡","愛知","三重","宮崎","北海道","東北太平洋","東北日本海","茨城","新潟北陸","関西","四国東","四国西","九州北","鹿児島","沖縄","その他・全国"];
+$('area').innerHTML='<option value="">選んでください</option>'+areas.map(a=>`<option>${a}</option>`).join('');
+// 写真のガイド枠
+const guide=[['デッキ全体','req'],['ボトム全体','req'],['ノーズ',''],['テール・フィン',''],['傷・リペア',''],['ロゴ・サイズ表記','']];
+const icon='<svg viewBox="0 0 34 34"><rect x="3" y="9" width="28" height="20" rx="5" fill="#bff1f6" stroke="#123241" stroke-width="2.4"/><rect x="11" y="5" width="12" height="6" rx="2" fill="#bff1f6" stroke="#123241" stroke-width="2.4"/><circle cx="17" cy="19" r="5.5" fill="#fff" stroke="#123241" stroke-width="2.4"/></svg>';
+const files=[];
+$('shots').innerHTML=guide.map((g,i)=>`<label class="shot ${g[1]}" data-i="${i}"><span class="x">×</span>${icon}${g[0]}<input type="file" accept="image/*"></label>`).join('');
+document.querySelectorAll('.shot').forEach(s=>{const i=+s.dataset.i,inp=s.querySelector('input');
+ inp.onchange=()=>{const f=inp.files[0];if(!f)return;shrink(f).then(d=>{files[i]=d;let im=s.querySelector('img');if(!im){im=document.createElement('img');s.appendChild(im)}im.src='data:image/jpeg;base64,'+d.data;s.classList.add('has');upd()})};
+ s.querySelector('.x').onclick=e=>{e.preventDefault();files[i]=null;s.querySelector('img')?.remove();s.classList.remove('has');inp.value='';upd()}});
+// 送る前に写真を縮める（長辺1600px）
+function shrink(f){return new Promise(r=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);r({name:f.name.replace(/\.\w+$/,'')+'.jpg',type:'image/jpeg',data:c.toDataURL('image/jpeg',.82).split(',')[1]})};im.src=URL.createObjectURL(f)})}
+const val=n=>(document.querySelector(`input[name=${n}]:checked`)||{}).value||'';
+const len=()=>$('ft').value?`${$('ft').value}'${$('inch').value||0}"`:'';
+const yen=n=>n.toLocaleString('ja-JP')+'円';
+let titleTouched=false;$('title').oninput=()=>{titleTouched=true;upd()};
+function upd(){
+ const p=+$('price').value||0,fee=Math.min(Math.floor(p*0.05),5000);
+ $('fee').textContent=p?yen(fee):'−';$('get').textContent=p?yen(p-fee):'−';
+ if(!titleTouched){$('title').value=[len(),$('vol').value?$('vol').value+'L':'',$('brand').value,val('kind')].filter(Boolean).join(' ')}
+ $('pv-t').textContent=$('title').value||'タイトル';$('pv-s').textContent=[val('grade'),$('area').value].filter(Boolean).join('・')||'−';
+ $('pv-p').textContent=p?`モッテクネ込み ${yen(p)}〜`:'モッテクネ込み −';
+ const first=files.find(Boolean);$('pv-ph').style.backgroundImage=first?`url(data:image/jpeg;base64,${first.data})`:'';$('pv-ph').textContent=first?'':'写真';
+}
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',upd));
+$('tpl').onclick=()=>{
+ const L=[];L.push(`【ボード】${[val('kind'),$('brand').value,$('model').value].filter(Boolean).join(' / ')||'（種類・ブランド）'}`);
+ L.push(`【サイズ】${[len(),$('wd').value,$('th').value,$('vol').value?$('vol').value+'L':''].filter(Boolean).join(' × ')||'（サイズ）'}`);
+ L.push(`【フィン】${val('fin')||'（フィンの種類）'}`);L.push(`【状態】${val('grade')||'（状態）'}／リペア：${val('repair')||'（有無）'}`);
+ L.push('','【使った期間・回数】','（例：2シーズン、週1回くらい）','','【傷・へこみ・リペアの場所】','（例：レールに小さなへこみ1か所。写真5枚目）','','【おすすめの人・波】','（例：腰〜胸サイズの波で、中級者に）','','【付属品】','（例：ニットケース、フィン）','','大会会場での手渡し（モッテクネ）でお届けします🏄');
+ $('desc').value=L.join('\n');};
+$('f').onsubmit=async e=>{e.preventDefault();
+ if(!files[0]||!files[1]){$('msg').textContent='デッキ全体・ボトム全体の写真は必須です';return}
+ if(!val('kind')||!val('grade')){$('msg').textContent='種類と状態を選んでください';return}
+ if(!$('desc').value.trim()){$('msg').textContent='説明文を入れてください（ひな形を使うとかんたんです）';return}
+ $('go').disabled=true;$('msg').textContent='送信中…（写真が多いと少しかかります）';
+ const d={type:'出品',name:$('name').value,contact:$('contact').value,area:$('area').value,kind:val('kind'),
+  size:[len(),$('wd').value,$('th').value,$('vol').value?$('vol').value+'L':''].filter(Boolean).join(' / '),
+  brand:[$('brand').value,$('model').value].filter(Boolean).join(' / '),condition:`${val('grade')}／リペア：${val('repair')||'未選択'}／フィン：${val('fin')||'未選択'}`,
+  price:$('price').value,place:$('place').value,title:$('title').value,grade:val('grade'),description:$('desc').value,photos:files.filter(Boolean)};
+ try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});$('f').style.display='none';document.querySelector('.foot').style.display='none';$('done').style.display='block';scrollTo(0,0)}
+ catch(err){$('msg').textContent='送れませんでした。時間をおいてもう一度お試しください。';$('go').disabled=false}};
+</script></body></html>
