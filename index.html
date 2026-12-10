@@ -153,9 +153,9 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <p class="lead">だから、運ぶのは<b>「どうせ大会に行く人」</b>の車の空きスペース。</p>
 <div class="cmp">
 <div class="card bad tilt-l"><svg viewBox="0 0 110 96" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="20" y="30" width="70" height="52" rx="6" fill="#e9c48e"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M20 44 H90" fill="none"/><circle cx="44" cy="58" r="3" fill="#123241"/><circle cx="66" cy="58" r="3" fill="#123241"/><path d="M48 70 Q55 64 62 70" fill="none" stroke="#123241" stroke-width="2.4" stroke-linecap="round"/><path stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M92 22 Q98 32 92 36 Q86 32 92 22Z" fill="#9be3ee"/><text x="14" y="22" font-family="Yomogi" font-size="15" fill="#d9534f">高い…</text></svg>
-<h3>ふつうの配送</h3><ul><li>大きい板は送料が高い</li><li>梱包がめんどう</li><li>輸送中の破損が心配</li></ul></div>
+<h3>ふつうの配送</h3><ul><li>大きい板は送料が高い</li><li>大きな箱や専用の梱包材が必要</li><li>輸送中の破損が心配</li></ul></div>
 <div class="card good tilt-r"><span class="stamp">これ<br>だ！</span><svg viewBox="0 0 110 96" filter="url(#rough)"><use href="#van" x="4" y="14" width="102" height="76"/></svg>
-<h3>モッテクネ</h3><ul><li>サーファーが手で運ぶ</li><li>梱包いらず</li><li>会場で顔を見て手渡し</li></ul></div>
+<h3>モッテクネ</h3><ul><li>サーファーが手で運ぶ</li><li>ニットケース等の簡単な梱包でOK（売り手が用意）</li><li>会場で顔を見て手渡し</li></ul></div>
 </div>
 <div class="card route tape"><svg viewBox="0 0 680 210" font-family="Mochiy Pop One" text-anchor="middle"><g filter="url(#rough)">
 <path d="M95 80 C170 20 200 20 238 60" stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2 9" marker-end="url(#ah)"/>
@@ -179,7 +179,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <div class="tabs"><button class="on" data-s="s1">出品する人</button><button data-s="s2">運ぶ人</button><button data-s="s3">買う人</button></div>
 <div class="steps on" id="s1">
 <div class="card st"><span class="num">1</span><svg viewBox="0 0 86 80" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="12" y="22" width="62" height="44" rx="10" fill="#2ec4d6"/><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="30" y="12" width="24" height="12" rx="4" fill="#2ec4d6"/><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="43" cy="44" r="13" fill="#fff"/><circle cx="43" cy="44" r="5" fill="#123241"/><use href="#sparkle" x="64" y="6" width="16" height="16"/></svg><div><b>写真を撮って出品</b><p>表・裏・傷の写真と希望価格を入れるだけ。</p></div></div>
-<div class="card st"><span class="num">2</span><svg viewBox="0 0 86 80" filter="url(#rough)"><use href="#van" x="2" y="10" width="82" height="62"/></svg><div><b>モッテクヒトに渡す</b><p>近くの運び手が受け取り、写真で記録します。</p></div></div>
+<div class="card st"><span class="num">2</span><svg viewBox="0 0 86 80" filter="url(#rough)"><use href="#van" x="2" y="10" width="82" height="62"/></svg><div><b>梱包してモッテクヒトに渡す</b><p>ケースなどで梱包して渡します（梱包は売り手の責任）。受け取り時に写真で記録します。</p></div></div>
 <div class="card st"><span class="num">3</span><svg viewBox="0 0 86 80" filter="url(#rough)"><circle stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" cx="43" cy="42" r="26" fill="#ffb627"/><text x="43" y="52" text-anchor="middle" font-family="Mochiy Pop One" font-size="26" fill="#123241">¥</text><use href="#sparkle" x="66" y="8" width="16" height="16"/><use href="#sparkle" x="6" y="52" width="12" height="12"/></svg><div><b>3営業日以内に入金</b><p>買い手の「受け取りました」のあと、お振込み。</p></div></div></div>
 <div class="steps" id="s2">
 <div class="card st"><span class="num">1</span><svg viewBox="0 0 86 80" filter="url(#rough)"><rect stroke="#123241" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" x="10" y="16" width="66" height="48" rx="8" fill="#fff"/><use href="#kid" x="14" y="22" width="30" height="38" style="color:#2ec4d6"/><path d="M50 32h18M50 42h18M50 52h12" stroke="#123241" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><div><b>登録と本人確認</b><p>オンライン本人確認（外部サービス）で安心。</p></div></div>
@@ -262,6 +262,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <details><summary>いつから使えますか？</summary><p>現在は先行登録の受付中です。開始のご案内はLINEでお送りします。</p></details>
 <details><summary>受け取れない大会のときは？</summary><p>受け渡しの大会・場所が合う取引だけを組み合わせます。合わない場合は取引は成立しません。</p></details>
 <details><summary>運ぶ人に報酬は出ますか？</summary><p>報酬ではなく、燃料代・高速代など実際にかかった費用の一部を分担していただく形です（1本あたり上限6,000円）。</p></details>
+<details><summary>梱包はだれがしますか？</summary><p>売り手の方の責任で梱包してください。ニットケースやボードケースに入れ、ノーズ・テール・フィンまわりを保護するのがおすすめです。</p></details>
 <details><summary>板が傷ついていたら？</summary><p>受け取り時・受け渡し時に写真で状態を記録します。取り扱いの詳しいルールは開始までにお知らせします。</p></details>
 <details><summary>受け取りボタンを押し忘れたら？</summary><p>受け渡しから7日たつと自動的に完了になります。それまでに連絡があれば保留にします。</p></details>
 </div></section>
