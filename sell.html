@@ -74,7 +74,8 @@ textarea{min-height:150px}
 <div class="box"><h2><span class="n">5</span>受け渡しとエリア</h2>
 <label class="l">あなたのエリア<i>必須</i></label><select id="area" required></select>
 <label class="l">渡せる大会・場所（任意）</label><input type="text" id="place" placeholder="例：12月の一宮の大会">
-<div class="row"><div><label class="l">お名前<i>必須</i></label><input type="text" id="name" required></div><div><label class="l">LINEの表示名<i>必須</i></label><input type="text" id="contact" required></div></div></div>
+<div class="row"><div><label class="l">お名前<i>必須</i></label><input type="text" id="name" required></div><div><label class="l">LINEの表示名<i>必須</i></label><input type="text" id="contact" required></div></div>
+<label class="l">メールアドレス<i>必須</i></label><input type="email" id="email" required autocomplete="email" inputmode="email" placeholder="取引のトークルームの招待が届きます"></div>
 
 <div class="box"><h2><span class="n">6</span>価格</h2>
 <label class="l">板代<i>必須</i></label><div class="unit"><input type="number" id="price" min="1000" step="500" placeholder="80000" required><span>円</span></div>
@@ -133,7 +134,7 @@ $('f').onsubmit=async e=>{e.preventDefault();
  if(!val('kind')||!val('grade')){$('msg').textContent='種類と状態を選んでください';return}
  if(!$('desc').value.trim()){$('msg').textContent='説明文を入れてください（ひな形を使うとかんたんです）';return}
  $('go').disabled=true;$('msg').textContent='送信中…（写真が多いと少しかかります）';
- const d={type:'出品',name:$('name').value,contact:$('contact').value,area:$('area').value,kind:val('kind'),
+ const d={type:'出品',name:$('name').value,contact:$('contact').value,email:$('email').value,area:$('area').value,kind:val('kind'),
   size:[len(),$('wd').value,$('th').value,$('vol').value?$('vol').value+'L':''].filter(Boolean).join(' / '),
   brand:[$('brand').value,$('model').value].filter(Boolean).join(' / '),condition:`${val('grade')}／リペア：${val('repair')||'未選択'}／フィン：${val('fin')||'未選択'}`,
   price:$('price').value,place:$('place').value,title:$('title').value,grade:val('grade'),description:$('desc').value,photos:files.filter(Boolean)};
