@@ -33,6 +33,10 @@ svg .ink{stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin
 .btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
 .btn.sun{background:var(--sun)}.btn.wht{background:#fff}
 .btn small{display:block;font-family:'Zen Maru Gothic';font-size:11px;font-weight:700}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pl{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 10px;font-size:12.5px;line-height:1.5;font-weight:700}.pl b{display:block;font-family:'Mochiy Pop One';font-weight:400;font-size:15px;margin-bottom:2px}
+.mk3{display:grid;gap:16px;margin-top:24px}.mk3 .card{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:center;padding:12px 14px}.mk3 svg{width:70px;height:64px}.mk3 b{font-family:'Mochiy Pop One';font-weight:400;font-size:15px;display:block}.mk3 p{margin:0;font-size:13.5px;color:#4b6470}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.cats span{background:#fff;border:2.5px solid var(--ink);border-radius:99px;padding:4px 12px;font-weight:900;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.item{padding:0;overflow:hidden}.item .th{aspect-ratio:1;display:grid;place-items:center;border-bottom:3px solid var(--ink);position:relative}.item .th svg{width:78%;height:78%}.item .th em{position:absolute;top:6px;left:6px;font-style:normal;background:#fff;border:2px solid var(--ink);border-radius:8px;font-size:10px;font-weight:900;padding:0 6px}.item .in{padding:8px 10px;font-size:12.5px;line-height:1.5}.item .in b{display:block;font-size:13.5px}.item .pr{font-family:'Mochiy Pop One';color:#e0524f;font-size:13px}
 .hero .scene{display:block;width:100%;margin-top:18px}
 /* compare */
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
@@ -70,9 +74,9 @@ svg .ink{stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin
 .formbox{padding:24px 18px;margin-top:24px;background:#fff}
 .prog{display:flex;gap:8px;margin-bottom:14px}.prog span{flex:1;height:10px;border-radius:99px;background:#eee4d2;border:2px solid var(--ink)}.prog span.on{background:var(--aqua)}
 .meta{font-family:'Yomogi';font-size:16px;color:var(--ocean)}
-.role{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0}
+.role{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:6px 0}
 .role label{border:3px solid var(--ink);border-radius:14px;padding:10px;text-align:center;font-family:'Mochiy Pop One';cursor:pointer;font-size:14px;background:#fff}
-.role input{display:none}.role label:has(input:checked){background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
+.role.r3 label{font-size:12px;padding:10px 4px}.role input{display:none}.role label:has(input:checked){background:var(--sun);box-shadow:3px 3px 0 var(--ink)}
 .f label.l{display:block;font-weight:900;font-size:14px;margin:14px 0 4px}.f label.l i{font-style:normal;color:#d9534f;font-size:11px;margin-left:4px}
 .f input:not([type=radio]):not([type=checkbox]),.f select,.f textarea{width:100%;padding:12px;border:2.5px solid var(--ink);border-radius:12px;font-size:16px;font-family:inherit;background:#fffdf8}
 .f input:focus,.f select:focus,.f textarea:focus{outline:3px solid var(--aqua)}
@@ -108,10 +112,10 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 
 <header class="hero"><div class="w">
 <div class="logo-wrap"><img src="logo_512.jpg" alt="ウルネカウネ サーフボードマーケットプレイス" class="logo-img"></div>
-<h1>そのボード、<br>次の大会で<span>届けます。</span></h1>
-<p>大きくて送りにくいサーフボードを、<br>同じ大会に行くサーファーが運ぶ。<br>新しい個人間売買のかたちです。</p>
-<div><span class="bub">🏁 大会カレンダー連動</span><span class="bub">🔒 代金はお預かり</span><span class="bub">📦 梱包いらず</span></div>
-<div class="cta2" style="margin-top:12px"><a class="btn sun" href="#entry" data-role="出品">ボードを出品<small>出品は無料</small></a><a class="btn wht" href="#entry" data-role="運び手">運び手になる<small>実費を分担</small></a></div>
+<h1>サーフボードを、<br>サーファー同士で<br><span>売り買い。</span></h1>
+<p>サーフボード専門のマーケットプレイス。<br>届け方は、大会に行くサーファーが運ぶ<br>「モッテクネ」で送料の悩みもなし。</p>
+<div class="pillars"><div class="pl"><b>🏄 売る・買う</b>サーフボード専門<br>出品は無料</div><div class="pl"><b>🚐 届ける</b>モッテクネで<br>会場で手渡し</div></div>
+<div class="cta2" style="margin-top:12px"><a class="btn sun" href="sell.html">ボードを出品<small>出品は無料</small></a><a class="btn wht" href="#entry" data-role="買い手">ボードを探す<small>先行登録</small></a></div>
 </div>
 <svg class="scene" viewBox="0 0 720 230" aria-hidden="true"><g filter="url(#rough)">
 <use href="#sun" x="580" y="6" width="104" height="104"/>
@@ -124,7 +128,27 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 </g></svg></header>
 
 <section><div class="w">
-<span class="tag">〜 こんなこと、ありませんか？ 〜</span><br>
+<span class="tag">〜 サーフボード専門マーケット 〜</span><br>
+<h2><span class="mk">売りたい人と、<br>買いたい人をつなぐ</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<p class="lead">ウルネカウネは、サーファー同士がボードを売り買いする場所。専門だから、探しやすくて出しやすい。</p>
+<div class="cats"><span>ショート</span><span>ミッドレングス</span><span>ファン</span><span>ロング</span><span>フィッシュ</span><span>ボディボード</span></div>
+<div class="grid">
+<div class="card item tilt-l"><div class="th" style="background:#bff1f6"><em>イメージ</em><svg viewBox="0 0 100 100"><use href="#board" width="100" height="100"/></svg></div><div class="in"><b>5'10" 30L ショート</b>目立った傷なし・千葉<div class="pr">モッテクネ込み 86,000円</div></div></div>
+<div class="card item tilt-r"><div class="th" style="background:#ffe3a8"><em>イメージ</em><svg viewBox="0 0 100 100"><use href="#board" width="100" height="100"/></svg></div><div class="in"><b>9'2" ロング</b>やや傷あり・神奈川（湘南）<div class="pr">モッテクネ込み 64,500円</div></div></div>
+<div class="card item tilt-r"><div class="th" style="background:#ffd0d6"><em>イメージ</em><svg viewBox="0 0 100 100"><use href="#board" width="100" height="100"/></svg></div><div class="in"><b>6'4" ファン</b>未使用に近い・静岡<div class="pr">モッテクネ込み 39,800円</div></div></div>
+<div class="card item tilt-l"><div class="th" style="background:#d9f5df"><em>イメージ</em><svg viewBox="0 0 100 100"><use href="#board" width="100" height="100"/></svg></div><div class="in"><b>5'6" フィッシュ</b>傷・へこみあり・宮崎<div class="pr">モッテクネ込み 28,200円</div></div></div>
+</div>
+<p class="note" style="margin-top:8px">※画面のイメージです。実際の出品ではありません。</p>
+<div class="mk3">
+<div class="card tilt-l"><svg viewBox="0 0 70 64" filter="url(#rough)"><circle cx="30" cy="28" r="18" fill="#bff1f6" stroke="#123241" stroke-width="3.2"/><path d="M43 41 L58 56" stroke="#123241" stroke-width="7" stroke-linecap="round"/><text x="30" y="34" text-anchor="middle" font-family="Mochiy Pop One" font-size="13" fill="#123241">L</text></svg><div><b>サイズ・容量で探せる</b><p>長さ・幅・厚さ・容量（L）と、種類・エリアで見つけやすい。</p></div></div>
+<div class="card tilt-r"><svg viewBox="0 0 70 64" filter="url(#rough)"><rect x="8" y="10" width="54" height="44" rx="9" fill="#ffb627" stroke="#123241" stroke-width="3.2"/><path d="M18 24h34M18 33h26M18 42h30" stroke="#123241" stroke-width="3" stroke-linecap="round"/></svg><div><b>状態が6段階でひと目でわかる</b><p>写真のガイドつきで、傷やリペアも分かりやすく。</p></div></div>
+<div class="card tilt-l"><svg viewBox="0 0 70 64" filter="url(#rough)"><circle cx="35" cy="32" r="22" fill="#ff8fa3" stroke="#123241" stroke-width="3.2"/><text x="35" y="40" text-anchor="middle" font-family="Mochiy Pop One" font-size="20" fill="#fff">0</text></svg><div><b>出品は無料</b><p>売れたときだけ手数料5%（上限5,000円・税込）。</p></div></div>
+</div>
+<div class="cta2" style="margin-top:24px"><a class="btn sun" href="sell.html">ボードを出品する</a><a class="btn wht" href="#entry" data-role="買い手">探している板を登録</a></div>
+</div></section>
+
+<section><div class="w">
+<span class="tag">〜 届け方も、新しい 〜</span><br>
 <h2><span class="mk">ボードを送るのって大変…</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
 <p class="lead">だから、運ぶのは<b>「どうせ大会に行く人」</b>の車の空きスペース。</p>
 <div class="cmp">
@@ -146,6 +170,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <g font-size="20" fill="#123241"><text x="80" y="182">売り手</text><text x="286" y="182">モッテクヒト</text><text x="476" y="182">大会会場</text><text x="622" y="182">買い手</text></g>
 <g font-family="Yomogi" font-size="20" fill="#0e4d64"><text x="168" y="22">預けて</text><text x="390" y="134">大会へGO!</text><text x="556" y="18">手渡し</text></g>
 </svg></div>
+<div style="text-align:center;margin-top:22px"><a class="btn wht" href="#entry" data-role="運び手" style="display:inline-block;width:auto;padding:10px 22px">🚐 大会に行く人は「運び手」に登録</a></div>
 </div></section>
 
 <section><div class="w">
@@ -203,7 +228,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <div class="card formbox"><form class="f" id="f">
 <div class="prog"><span class="on"></span><span></span></div>
 <div class="page on" data-p="1"><div class="meta">STEP 1 / 2　あなたについて</div>
-<div class="role"><label><input type="radio" name="type" value="出品" checked>🏄 出品したい</label><label><input type="radio" name="type" value="運び手">🚐 運べる</label></div>
+<div class="role r3"><label><input type="radio" name="type" value="出品" checked>🏄 売りたい</label><label><input type="radio" name="type" value="買い手">🔍 買いたい</label><label><input type="radio" name="type" value="運び手">🚐 運べる</label></div>
 <label class="l">お名前<i>必須</i></label><input name="name" required autocomplete="name" placeholder="運び手の方は本名">
 <label class="l">LINEの表示名<i>必須</i></label><input name="contact" required>
 <label class="l">エリア<i>必須</i></label><select name="area" required id="area"></select>
@@ -214,6 +239,11 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <label class="l">希望価格（板代・円）<i>必須</i></label><input name="price" type="number" inputmode="numeric" min="1000">
 <label class="l">サイズ・ブランド・状態</label><textarea name="condition" rows="3" placeholder="例：5'10 30L／〇〇／小傷あり"></textarea>
 <label class="l">写真（任意・最大4枚）</label><input type="file" name="photos" accept="image/*" multiple><div class="note">あとからLINEで送ってもOKです。</div></div>
+<div class="only buy"><div class="meta">STEP 2 / 2　探しているボード</div>
+<label class="l">種類<i>必須</i></label><select name="want_kind"><option value="">選んでください</option><option>ショート</option><option>ミッドレングス</option><option>ファン</option><option>ロング</option><option>フィッシュ</option><option>ボディボード</option><option>なんでも</option></select>
+<label class="l">長さ・容量の希望</label><input name="want_size" placeholder="例：5'8〜6'0、28〜32L">
+<label class="l">予算（モッテクネ込み・円）</label><input name="budget" type="number" inputmode="numeric" placeholder="例：60000">
+<label class="l">受け取れそうな大会・会場</label><input name="want_place"></div>
 <div class="only carry"><div class="meta">STEP 2 / 2　運べる条件</div>
 <label class="l">車種（ボードを積めるか）<i>必須</i></label><input name="car" placeholder="例：ハイエース／ルーフキャリアあり">
 <label class="l">運べる本数</label><select name="capacity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
@@ -236,7 +266,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 </div></section>
 
 <footer>サーフボードマーケットプレイス ウルネカウネ<br>いただいた情報は、ご案内・取引の連絡・本人確認にだけ使います。</footer>
-<div class="sticky"><div class="cta2"><a class="btn sun" href="#entry" data-role="出品">ボードを出品</a><a class="btn wht" href="#entry" data-role="運び手">運び手になる</a></div></div>
+<div class="sticky"><div class="cta2"><a class="btn sun" href="sell.html">ボードを出品</a><a class="btn wht" href="#entry" data-role="買い手">ボードを探す</a></div></div>
 
 <script>
 const ENDPOINT="https://script.google.com/macros/s/AKfycbwgof5hx_97OAoWvyB23C4QADH8XCW-kzmSDdKM1qc6SGKFuQWTjMxulZL2KyXpeUwZ/exec";
@@ -246,8 +276,8 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.que
 const f=document.getElementById('f'),pages=f.querySelectorAll('.page'),bars=f.querySelectorAll('.prog span');
 const role=()=>f.type.value;
 function go(n){pages.forEach(p=>p.classList.toggle('on',p.dataset.p==n));bars.forEach((b,i)=>b.classList.toggle('on',i<n));
-const s=role()==='出品';f.querySelector('.sell').style.display=s?'block':'none';f.querySelector('.carry').style.display=s?'none':'block';
-f.kind.required=s;f.price.required=s;f.car.required=!s;}
+const r=role(),s=r==='出品',b=r==='買い手',c=r==='運び手';f.querySelector('.sell').style.display=s?'block':'none';f.querySelector('.buy').style.display=b?'block':'none';f.querySelector('.carry').style.display=c?'block':'none';
+f.kind.required=s;f.price.required=s;f.car.required=c;f.want_kind.required=b;}
 document.querySelectorAll('[data-role]').forEach(a=>a.addEventListener('click',()=>{f.querySelector(`input[value="${a.dataset.role}"]`).checked=true;go(1)}));
 next.onclick=()=>{for(const el of pages[0].querySelectorAll('[required]')){if(!el.reportValidity())return}go(2)};
 back.onclick=()=>go(1);
