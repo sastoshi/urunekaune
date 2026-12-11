@@ -164,7 +164,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <p class="lead">売り手は対応できる方法を選んで出品し、買い手は方法を1つ選びます。価格は受け取り方ごとに表示します。</p>
 <div class="how3">
 <div class="card tilt-l"><b>🚐 ① モッテクネ込み（サーファーが運ぶ）</b><p>大会やサーフトリップに行くサーファーが、ついでに運びます。行きに持ってく（型A）も、帰りに持って帰る（型B）もOK。「たまたまそっちに行く予定があるから持ってくよ」もOK。燃料代・高速代など実費の分担（1本あたり上限6,000円）込みの価格です。</p></div>
-<div class="card tilt-r"><b>🤝 ② 直接手渡し</b><p>売り手から直接受け取ります。待ち合わせでも、大会会場でもOK。追加の費用はかかりません。</p></div>
+<div class="card tilt-r"><b>🤝 ② 直接手渡し</b><p>売り手から直接受け取ります。待ち合わせでも、大会会場でも、サーフトリップ先でもOK。追加の費用はかかりません。</p></div>
 <div class="card tilt-l"><b>📦 ③ 運送業者</b><p>売り手と買い手で業者を選んで手配します（契約は当事者と業者の間）。送料・受け付けるサイズは各社でご確認ください。</p>
 <div class="lk"><a href="https://www.kuronekoyamato.co.jp/" target="_blank" rel="noopener">ヤマト運輸</a><a href="https://www.sagawa-exp.co.jp/" target="_blank" rel="noopener">佐川急便</a><a href="https://www.post.japanpost.jp/" target="_blank" rel="noopener">日本郵便</a></div></div>
 </div>
@@ -209,13 +209,22 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <g font-family="Yomogi" font-size="20" fill="#0e4d64"><text x="143" y="22">現地で渡す</text><text x="290" y="138">受け取って</text><text x="515" y="22">地元へ持って帰る</text></g>
 </svg></div>
 <p class="note" style="margin-top:6px">大会の会場だけでなく、サーフトリップ先で受け取って地元へ持って帰ることもできます。</p>
+<div class="card tilt-l" style="margin-top:22px;padding:14px 16px;background:#fff7e0">
+<b style="font-family:'Mochiy Pop One';font-weight:400;font-size:15px">🌴 サーフトリップ先でも受け渡しできます</b>
+<p style="margin:6px 0 0;font-size:13.5px;color:#4b6470">大会がなくても大丈夫。「この日、ここへトリップに行く」という予定があれば、その行き先で受け渡しができます。</p>
+<ul style="margin:8px 0 0;padding-left:18px;font-size:13.5px;color:#4b6470">
+<li><b>行きに持ってく（型A）</b>：たとえば千葉から宮崎へトリップに行く人が、千葉の売り手から預かって、宮崎で買い手に手渡し。</li>
+<li><b>帰りに持って帰る（型B）</b>：同じ人が、宮崎で売り手から受け取って、千葉に持って帰って買い手に手渡し。</li>
+</ul>
+<p class="note" style="margin:6px 0 0">※例です。受け渡しの場所・時間は、トークルームで当事者どうしが決めます。</p></div>
 <div class="card tilt-r" style="margin-top:26px;padding:14px 14px 16px;background:#eafcfd">
 <b style="font-family:'Mochiy Pop One';font-weight:400;font-size:15px">🚐 モッテクヒトのいいところ</b>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 12px;text-align:center;font-size:12px;line-height:1.45">
 <div><div style="font-size:24px">⛽</div><b>遠征の負担が軽く</b><br>燃料代・高速代を分担</div>
 <div><div style="font-size:24px">🤙</div><b>空きを活かす</b><br>いつもの道で仲間に届ける</div>
 <div><div style="font-size:24px">⭐</div><b>会場でつながる</b><br>評価がたまり、顔見知りが増える</div></div>
-<a class="btn sun" href="#entry" data-role="運び手" style="padding:10px">大会・サーフトリップに行く人は「運び手」に登録</a></div>
+<a class="btn sun" href="#entry" data-role="運び手" style="padding:10px">大会・サーフトリップに行く人は「運び手」に登録</a>
+<a class="btn wht" href="#trip" style="padding:10px;margin-top:10px">登録した人は、トリップ予定を1回ずつ追加 →</a></div>
 </div></section>
 
 <section><div class="w">
@@ -289,7 +298,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <label class="l">種類<i>必須</i></label><select name="want_kind"><option value="">選んでください</option><option>ショート</option><option>ミッドレングス</option><option>ファン</option><option>ロング</option><option>フィッシュ</option><option>ボディボード</option><option>なんでも</option></select>
 <label class="l">長さ・容量の希望</label><input name="want_size" placeholder="例：5'8〜6'0、28〜32L">
 <label class="l">予算（モッテクネ込み・円）</label><input name="budget" type="number" inputmode="numeric" placeholder="例：60000">
-<label class="l">受け取れそうな大会・会場</label><input name="want_place"></div>
+<label class="l">受け取れそうな大会・会場・トリップ先</label><input name="want_place"></div>
 <div class="only carry"><div class="meta">STEP 2 / 2　運べる条件</div>
 <label class="l">車種（ボードを積めるか）<i>必須</i></label><input name="car" placeholder="例：ハイエース／ルーフキャリアあり">
 <label class="l">運べる本数</label><select name="capacity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
@@ -302,6 +311,25 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <p style="text-align:center;margin-top:18px"><a class="btn wht" href="sell.html" style="display:inline-block;width:auto;padding:10px 20px">📷 写真と説明を自分で作って出品する →</a></p>
 </div></section>
 
+<section id="trip"><div class="w">
+<span class="tag">〜 運び手の方へ 〜</span><br>
+<h2><span class="mk">トリップ予定を登録（1回だけでもOK）</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<p class="lead">「この日、ここへトリップに行くけど、持っていく板ある？」を、予定ごとに1回ずつ登録できます。合う板があれば、運営からLINEでご連絡します。</p>
+<div class="card formbox"><form class="f" id="tf">
+<label class="l">LINEの表示名<i>必須</i></label><input name="contact" required placeholder="運び手登録と同じ表示名">
+<label class="l">お名前<i>必須</i></label><input name="name" required autocomplete="name" placeholder="本名">
+<label class="l">日にち<i>必須</i></label><input name="trip_date" type="date" required>
+<label class="l">出発するエリア<i>必須</i></label><select name="area" required class="areasel"></select>
+<label class="l">行き先のエリア<i>必須</i></label><select name="dest" required class="areasel"></select>
+<label class="l">行き先の場所（わかれば）</label><input name="dest_place" placeholder="例：宮崎・木崎浜あたり">
+<label class="l">運べるのは<i>必須</i></label><select name="direction" required><option value="">選んでください</option><option>行きだけ（持ってく）</option><option>帰りだけ（持って帰る）</option><option>行きも帰りも</option></select>
+<label class="l">運べる本数</label><select name="capacity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+<label class="l">ひとこと</label><textarea name="memo" rows="2" placeholder="例：ロングも積めます／午前中なら受け渡しOK"></textarea>
+<div class="kyc">🪪 運び手の登録がまだの方は、先に<a href="#entry" data-role="運び手">運び手の登録</a>をお願いします。本人確認が済むまで、運ぶ依頼はお送りしません。</div>
+<div class="row2" style="grid-template-columns:1fr"><button class="btn sun">トリップ予定を登録する</button></div>
+<div class="msg"></div></form></div>
+</div></section>
+
 <section><div class="w">
 <span class="tag">〜 Q&amp;A 〜</span><br><h2><span class="mk">よくある質問</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
 <details><summary>出品にお金はかかりますか？</summary><p>出品は無料です。売れたときだけ、板代の5%（上限5,000円・税込）の手数料がかかります。</p></details>
@@ -311,6 +339,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <details><summary>運ぶ人が見つからないときは？</summary><p>買い手の方に、A：次の大会まで待つ／B：売り手と直接手渡し／C：配送（梱包は売り手・送料は買い手）から選んでいただきます。入金前なので返金の手間はありません。</p></details>
 <details><summary>運ぶ人が急に行けなくなったら？</summary><p>運営が代わりの人を探します。見つからなければ上のA〜Cから選べます。どれも選ばない場合は取引を取り消し、お支払い済みの代金は全額お返しします。</p></details>
 <details><summary>大会以外でも運べますか？</summary><p>はい。サーフトリップや帰省など、「たまたまそっちに行く予定がある」ときも運べます。行き先と空いている本数を登録してください。</p></details>
+<details><summary>トリップの予定は毎回登録するの？</summary><p>はい、予定ごとに「トリップ予定を登録」から1回ずつ登録してください。1回だけの参加でも大丈夫です。合う板がなければ、ご連絡はしません。</p></details>
 <details><summary>本人確認はどうやるの？</summary><p>売る人・買う人・運ぶ人の全員が対象です。登録時にLINEで連絡先を確認し、受け渡しのときに身分証を提示していただきます。身分証の画像は保管しません。</p></details>
 <details><summary>運ぶ人に報酬は出ますか？</summary><p>報酬ではなく、燃料代・高速代など実際にかかった費用の一部を分担していただく形です（1本あたり上限6,000円）。</p></details>
 <details><summary>梱包はだれがしますか？</summary><p>売り手の方の責任で梱包してください。ニットケースやボードケースに入れ、ノーズ・テール・フィンまわりを保護するのがおすすめです。</p></details>
@@ -324,7 +353,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <script>
 const ENDPOINT="https://script.google.com/macros/s/AKfycbwgof5hx_97OAoWvyB23C4QADH8XCW-kzmSDdKM1qc6SGKFuQWTjMxulZL2KyXpeUwZ/exec";
 const areas=["千葉","神奈川（湘南）","静岡","愛知","三重","宮崎","北海道","東北太平洋","東北日本海","茨城","新潟北陸","関西","四国東","四国西","九州北","鹿児島","沖縄","その他・全国"];
-area.innerHTML='<option value="">選んでください</option>'+areas.map(a=>`<option>${a}</option>`).join('');
+const aopt='<option value="">選んでください</option>'+areas.map(a=>`<option>${a}</option>`).join('');area.innerHTML=aopt;document.querySelectorAll('.areasel').forEach(x=>x.innerHTML=aopt);
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button,.steps').forEach(e=>e.classList.remove('on'));b.classList.add('on');document.getElementById(b.dataset.s).classList.add('on')});
 const f=document.getElementById('f'),pages=f.querySelectorAll('.page'),bars=f.querySelectorAll('.prog span');
 const role=()=>f.type.value;
@@ -339,4 +368,7 @@ f.onsubmit=async e=>{e.preventDefault();const m=f.querySelector('.msg');m.textCo
 const d={};new FormData(f).forEach((v,k)=>{if(!(v instanceof File))d[k]=v});
 if(role()==='出品'){d.photos=await Promise.all([...f.photos.files].slice(0,4).map(toB64))}
 try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});m.textContent='登録ありがとうございます！LINEでご案内します 🏄';f.reset();go(1)}catch(err){m.textContent='送れませんでした。時間をおいてもう一度お試しください。'}};
+const tf=document.getElementById('tf');
+tf.onsubmit=async e=>{e.preventDefault();const m=tf.querySelector('.msg');m.textContent='送信中…';const d={type:'トリップ'};new FormData(tf).forEach((v,k)=>d[k]=v);
+try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});m.textContent='トリップ予定を受け付けました！合う板があればLINEでご連絡します 🏄';tf.reset()}catch(err){m.textContent='送れませんでした。時間をおいてもう一度お試しください。'}};
 </script></body></html>
