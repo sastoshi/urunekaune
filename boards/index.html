@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../logo_512.jpg"><title>出品一覧｜ウルネカウネ</title>
+<meta name="description" content="ウルネカウネの出品一覧。サーファー同士で売り買いするサーフボード専門マーケットプレイス。">
+<link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700;900&family=Yomogi&display=swap" rel="stylesheet">
+<style>
+:root{--ocean:#0e4d64;--aqua:#2ec4d6;--sun:#ffb627;--sand:#fbf5ea;--ink:#123241;--pink:#ff8fa3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:'Zen Maru Gothic',sans-serif;font-weight:500;line-height:1.85;padding-bottom:84px;background-image:radial-gradient(#eadfca 1.2px,transparent 1.2px);background-size:22px 22px}
+h1,h2,h3{font-family:'Mochiy Pop One',sans-serif;font-weight:400;line-height:1.4;margin:0}
+.w{max-width:720px;margin:0 auto;padding:0 22px}
+.tag{display:inline-block;font-family:'Yomogi';font-size:17px;color:var(--ocean);transform:rotate(-3deg);margin-bottom:6px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px 24px 16px 22px;box-shadow:5px 5px 0 var(--ink);position:relative}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:16px;border-radius:16px;padding:13px 8px;border:3px solid var(--ink);cursor:pointer;font-family:'Mochiy Pop One';color:var(--ink);box-shadow:4px 4px 0 var(--ink);width:100%}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.sun{background:var(--sun)}.btn.wht{background:#fff}.btn small{display:block;font-family:'Zen Maru Gothic';font-size:11px;font-weight:700}
+.cta2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+header{background:var(--aqua);border-bottom:3px solid var(--ink);padding:18px 0 28px}
+.back{display:inline-block;background:#fff;border:2.5px solid var(--ink);border-radius:99px;padding:2px 14px;font-weight:900;font-size:13px;color:var(--ink);text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
+.head{display:flex;gap:16px;align-items:center;margin-top:18px}
+.head img{width:84px;height:84px;border-radius:50%;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:#fff;object-fit:cover;flex:none}
+h1{font-size:34px;color:#fff;text-shadow:3px 3px 0 var(--ink);-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill}
+.head p{margin:4px 0 0;font-weight:700;font-size:14px;line-height:1.6}
+main{padding:34px 0 50px}
+.filters{padding:18px}
+.filters .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.filters label{display:block;font-weight:900;font-size:13px;margin:10px 0 4px}
+.filters label:first-child{margin-top:0}
+.filters input,.filters select{width:100%;padding:11px;border:2.5px solid var(--ink);border-radius:12px;font-size:16px;font-family:inherit;background:#fffdf8}
+.filters input:focus,.filters select:focus{outline:3px solid var(--aqua)}
+.count{margin:20px 2px 0;font-weight:900;color:var(--ocean)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.item{padding:0;overflow:hidden}
+.item .th{aspect-ratio:1;display:grid;place-items:center;border-bottom:3px solid var(--ink);background:#bff1f6;position:relative;font-size:54px}
+.item .th img{width:100%;height:100%;object-fit:cover;display:block}
+.item .th em{position:absolute;top:6px;left:6px;font-style:normal;background:#fff;border:2px solid var(--ink);border-radius:8px;font-size:10px;font-weight:900;padding:0 6px}
+.item .in{padding:10px 12px;font-size:12.5px;line-height:1.55}
+.item .in b{display:block;font-size:14px;line-height:1.45}
+.item .meta{color:#4b6470}
+.item .pr{font-family:'Mochiy Pop One';color:#e0524f;font-size:14px;margin-top:4px}
+.empty{margin-top:14px;padding:34px 22px;text-align:center}
+.empty .ic{font-size:52px;line-height:1.2}
+.empty h2{font-size:24px;margin:8px 0}
+.empty p{margin:0 auto 18px;max-width:460px;color:#3f5966;font-size:14.5px}
+.empty .cta2{max-width:520px;margin:0 auto}
+.note{font-size:12.5px;color:#5f7480;text-align:center;margin-top:14px}
+.how{margin-top:34px;padding:18px}
+.how h2{font-size:20px;margin-bottom:8px}
+.how p{margin:0;font-size:14px;color:#3f5966}
+footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padding:30px 22px 120px}
+footer a{color:#cfe3ea}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(251,245,234,.97);border-top:3px solid var(--ink);padding:10px 14px;z-index:9}
+.sticky .cta2{max-width:720px;margin:0 auto}.sticky .btn{padding:10px 6px;font-size:14px}
+@media(max-width:420px){.grid{grid-template-columns:1fr 1fr;gap:10px}h1{font-size:29px}.head img{width:68px;height:68px}}
+</style></head><body>
+<header><div class="w">
+<a class="back" href="../">← ウルネカウネ トップへ</a>
+<div class="head"><img src="../logo_512.jpg" alt="ウルネカウネ">
+<div><h1>出品一覧</h1><p>サーファー同士で売り買いする、<br>サーフボード専門マーケット。</p></div></div>
+</div></header>
+<main><div class="w">
+<span class="tag">〜 ほしい一本を探す 〜</span>
+<div class="card filters" role="search">
+<label for="q">キーワード</label>
+<input id="q" type="search" placeholder="例：ミッドレングス、6'8、湘南">
+<div class="row">
+<div><label for="kind">種類</label><select id="kind"><option value="">すべて</option><option>ショート</option><option>ミッドレングス</option><option>ファン</option><option>ロング</option><option>フィッシュ</option><option>ボディボード</option></select></div>
+<div><label for="area">エリア</label><select id="area"><option value="">すべて</option></select></div>
+</div>
+<label for="sort">並び順</label>
+<select id="sort"><option value="new">新しい順</option><option value="low">価格が安い順</option><option value="high">価格が高い順</option></select>
+</div>
+<p class="count" id="count">出品を読み込んでいます…</p>
+<div class="grid" id="grid"></div>
+<div class="card empty" id="empty" hidden>
+<div class="ic" aria-hidden="true">🏄</div>
+<h2>まだ出品がありません</h2>
+<p>いまは先行登録の受付中です。ほしい板の条件を「ナイカナ？」に出しておくと、眠っている板を持っている人が声をかけやすくなります。出品したい人は、先行登録からどうぞ。</p>
+<div class="cta2">
+<a class="btn sun" href="../#naikana">🔍 ナイカナ？<small>「探してます」を登録</small></a>
+<a class="btn wht" href="../#entry">先行登録する<small>売りたい・買いたい・運べる</small></a>
+</div>
+<p class="note">出品のお知らせはLINEでも受け取れます。<a href="https://pgr2z18n.autosns.app/line" target="_blank" rel="noopener" style="font-weight:900;color:var(--ocean)">LINEで受け取る →</a></p>
+</div>
+<div class="card how">
+<h2>受け取り方は3つから選べます</h2>
+<p>大会やサーフトリップへ行くサーファーが運ぶ「モッテクネ込み」、直接手渡し、運送業者。ほしい板が見つかったら、受け取り方まで含めて相談できます。</p>
+</div>
+</div></main>
+<footer>サーフボードマーケットプレイス ウルネカウネ<br>いただいた情報は、ご案内・取引の連絡・本人確認にだけ使います。<br>© 2026 SOVIDA｜運営者：SOVIDA｜<a href="https://sastoshi.github.io/terms/">利用規約</a></footer>
+<div class="sticky"><div class="cta2"><a class="btn sun" href="../#entry">ボードを出品</a><a class="btn wht" href="../#naikana">🔍 ナイカナ？</a></div></div>
+<script>
+const areas=["千葉","神奈川（湘南）","静岡","愛知","三重","宮崎","北海道","東北太平洋","東北日本海","茨城","新潟北陸","関西","四国東","四国西","九州北","鹿児島","沖縄","その他・全国"];
+const areaSel=document.getElementById('area');
+areas.forEach(a=>{const o=document.createElement('option');o.textContent=a;areaSel.append(o)});
+let items=[];
+const grid=document.getElementById('grid'),empty=document.getElementById('empty'),count=document.getElementById('count');
+const yen=n=>Number(n).toLocaleString()+'円';
+function card(it){
+ const c=document.createElement('article');c.className='card item';
+ const th=document.createElement('div');th.className='th';
+ if(it.image){const img=document.createElement('img');img.src=it.image;img.alt=it.title||'サーフボード';img.loading='lazy';th.append(img)}else{th.textContent='🏄'}
+ if(it.kind){const em=document.createElement('em');em.textContent=it.kind;th.append(em)}
+ const inn=document.createElement('div');inn.className='in';
+ const b=document.createElement('b');b.textContent=it.title||'サーフボード';
+ const m=document.createElement('div');m.className='meta';
+ m.textContent=[it.size,it.condition,it.area].filter(Boolean).join('・');
+ const pr=document.createElement('div');pr.className='pr';
+ pr.textContent=it.price?((it.delivery?it.delivery+' ':'')+yen(it.price)):'価格は相談';
+ inn.append(b,m,pr);c.append(th,inn);return c;
+}
+function render(){
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ const kind=document.getElementById('kind').value,area=areaSel.value,sort=document.getElementById('sort').value;
+ let list=items.filter(it=>{
+  if(kind&&it.kind!==kind)return false;
+  if(area&&it.area!==area)return false;
+  if(q&&![it.title,it.kind,it.size,it.area,it.condition].filter(Boolean).join(' ').toLowerCase().includes(q))return false;
+  return true;
+ });
+ if(sort==='low')list.sort((a,b)=>(a.price||Infinity)-(b.price||Infinity));
+ else if(sort==='high')list.sort((a,b)=>(b.price||0)-(a.price||0));
+ else list.sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')));
+ grid.innerHTML='';list.forEach(it=>grid.append(card(it)));
+ empty.hidden=list.length>0;
+ count.textContent=items.length?('出品 '+list.length+'件'+(list.length!==items.length?'（全'+items.length+'件中）':'')):'出品 0件';
+ if(items.length&&!list.length){empty.hidden=false;empty.querySelector('h2').textContent='条件に合う出品がありません';}
+}
+['q','kind','area','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+fetch('../listings.json').then(r=>r.ok?r.json():[]).then(list=>{items=Array.isArray(list)?list:[];render()}).catch(()=>{items=[];render()});
+</script></body></html>
