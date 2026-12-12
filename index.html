@@ -88,6 +88,7 @@ svg .ink{stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin
 .only{display:none}
 .how3{display:grid;gap:14px;margin-top:22px}.how3 .card{padding:12px 14px}.how3 b{font-family:'Mochiy Pop One';font-weight:400;font-size:15px;display:block}.how3 p{margin:2px 0 0;font-size:13.5px;color:#4b6470}.how3 .lk{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.how3 .lk a{background:#fff;border:2px solid var(--ink);border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:900;color:var(--ocean);text-decoration:none}
 .rtl{font-family:'Yomogi';font-size:17px;color:var(--ocean);margin:30px 0 -20px}
+.wantlist{display:grid;gap:12px;margin-top:18px}.want{background:#fff;border:3px solid var(--ink);border-radius:16px 20px 14px 18px;box-shadow:4px 4px 0 var(--ink);padding:14px 16px}.want .wk{font-family:'Mochiy Pop One';font-size:17px}.want .wm{font-size:13.5px;color:#4b6470}.want .wp{font-weight:900;color:var(--ocean)}.want.ex{border-style:dashed;box-shadow:none;opacity:.75}
 /* faq */
 details{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:12px 16px;margin-top:12px;box-shadow:3px 3px 0 var(--ink)}
 summary{font-weight:900;cursor:pointer;list-style:none;position:relative;padding-right:26px}summary::-webkit-details-marker{display:none}
@@ -310,6 +311,31 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <div class="row2"><button type="button" class="btn wht" id="back">戻る</button><button class="btn sun">登録する</button></div></div>
 <div class="msg"></div></form></div>
 <p style="text-align:center;margin-top:18px"><a class="btn wht" href="sell.html" style="display:inline-block;width:auto;padding:10px 20px">📷 写真と説明を自分で作って出品する →</a></p>
+<p style="text-align:center;margin-top:10px;font-size:14px">ほしい板がまだ出ていない人は <a href="#naikana" style="font-weight:900;color:var(--ocean)">🔍 ナイカナ？「探してます」へ</a></p>
+</div></section>
+
+
+<section id="naikana" style="padding-top:10px"><div class="w">
+<span class="tag">〜 探す側の入口 〜</span><br>
+<h2><span class="mk">ナイカナ？「探してます」</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
+<p class="lead">ほしい板がまだ出品されていない人は、条件を書いて発信できます。眠っている板を持っている人が見て、「あるよ」と声をかけやすくなります。連絡先は公開しません。合う板があれば運営からLINEでご連絡します。</p>
+<div class="wantlist" id="wantlist">
+<div class="want ex"><div class="wk">例）ミッドレングス 6'8〜7'2 探してます</div><div class="wm">容量 40L前後／湘南・千葉で受け取り希望／状態は小傷までOK</div><div class="wp">希望額 〜60,000円</div></div>
+</div>
+<p class="note" id="wantnote" style="text-align:center;margin-top:10px">いま載っている「探してます」は、運営が確認したものだけです。</p>
+<div class="card formbox" style="margin-top:18px"><form class="f" id="nf">
+<div class="meta">探してますを登録する（無料）</div>
+<label class="l">ほしい板の種類<i>必須</i></label><select name="want_kind" required><option value="">選んでください</option><option>ショート</option><option>ミッドレングス</option><option>ファン</option><option>ロング</option><option>フィッシュ</option><option>ボディボード</option><option>なんでも</option></select>
+<label class="l">サイズの希望（長さ・幅・厚さ・容量）<i>必須</i></label><input name="want_size" required placeholder="例：6'8〜7'2、40L前後">
+<label class="l">希望額（円）<i>必須</i></label><input name="budget" type="number" inputmode="numeric" min="1000" required placeholder="例：60000">
+<label class="l">エリア<i>必須</i></label><select name="area" required class="areasel"></select>
+<label class="l">受け取れそうな大会・会場・トリップ先</label><input name="want_place" placeholder="例：鵠沼の大会／千葉北へよく行きます">
+<label class="l">こだわり・詳細</label><textarea name="memo" rows="3" placeholder="例：ブランドは問わない／小傷までOK／フィン付き希望"></textarea>
+<label class="l">お名前<i>必須</i></label><input name="name" required autocomplete="name" placeholder="本名（公開しません）">
+<label class="l">LINEの表示名<i>必須</i></label><input name="contact" required placeholder="公開しません">
+<label class="l">メールアドレス<i>必須</i></label><input name="email" type="email" required autocomplete="email" inputmode="email" placeholder="公開しません">
+<div class="row2" style="grid-template-columns:1fr"><button class="btn sun">「探してます」を登録する</button></div>
+<div class="msg"></div></form></div>
 </div></section>
 
 <section id="trip"><div class="w">
@@ -372,4 +398,17 @@ try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});
 const tf=document.getElementById('tf');
 tf.onsubmit=async e=>{e.preventDefault();const m=tf.querySelector('.msg');m.textContent='送信中…';const d={type:'トリップ'};new FormData(tf).forEach((v,k)=>d[k]=v);
 try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});m.textContent='トリップ予定を受け付けました！合う板があればLINEでご連絡します 🏄';tf.reset()}catch(err){m.textContent='送れませんでした。時間をおいてもう一度お試しください。'}};
+
+const nf=document.getElementById('nf');
+nf.onsubmit=async e=>{e.preventDefault();const m=nf.querySelector('.msg');m.textContent='送信中…';
+const d={type:'買い手',naikana:'探してます'};new FormData(nf).forEach((v,k)=>d[k]=v);
+try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(d)});m.textContent='受け付けました！確認して「探してます」に載せます。合う板があればLINEでご連絡します 🏄';nf.reset()}catch(err){m.textContent='送れませんでした。時間をおいてもう一度お試しください。'}};
+fetch('naikana.json').then(r=>r.ok?r.json():[]).then(list=>{
+ if(!Array.isArray(list)||!list.length)return;
+ const box=document.getElementById('wantlist');box.innerHTML='';
+ list.slice(0,20).forEach(w=>{const c=document.createElement('div');c.className='want';
+  const a=document.createElement('div');a.className='wk';a.textContent=(w.kind||'ボード')+' '+(w.size||'')+' 探してます';
+  const b=document.createElement('div');b.className='wm';b.textContent=[w.area,w.place,w.memo].filter(Boolean).join('／');
+  const p=document.createElement('div');p.className='wp';p.textContent=w.budget?('希望額 〜'+Number(w.budget).toLocaleString()+'円'):'希望額 相談';
+  c.append(a,b,p);box.append(c)});}).catch(()=>{});
 </script></body></html>
