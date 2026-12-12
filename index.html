@@ -323,8 +323,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <div class="want ex"><div class="wk">例）ミッドレングス 6'8〜7'2 探してます</div><div class="wm">容量 40L前後／湘南・千葉で受け取り希望／状態は小傷までOK</div><div class="wp">希望額 〜60,000円</div></div>
 </div>
 <p class="note" id="wantnote" style="text-align:center;margin-top:10px">いま載っている「探してます」は、運営が確認したものだけです。</p>
-<div class="card formbox" style="margin-top:18px"><form class="f" id="nf">
-<div class="meta">探してますを登録する（無料）</div>
+<details class="card formbox" style="margin-top:18px;padding:18px"><summary style="font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:16px;color:var(--ocean)">🔍 「探してます」を登録する（無料）<span style="display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:12px;color:#4b6470;margin-top:2px">タップで記入フォームを開く</span></summary><form class="f" id="nf" style="margin-top:10px">
 <label class="l">ほしい板の種類<i>必須</i></label><select name="want_kind" required><option value="">選んでください</option><option>ショート</option><option>ミッドレングス</option><option>ファン</option><option>ロング</option><option>フィッシュ</option><option>ボディボード</option><option>なんでも</option></select>
 <label class="l">サイズの希望（長さ・幅・厚さ・容量）<i>必須</i></label><input name="want_size" required placeholder="例：6'8〜7'2、40L前後">
 <label class="l">希望額（円）<i>必須</i></label><input name="budget" type="number" inputmode="numeric" min="1000" required placeholder="例：60000">
@@ -335,7 +334,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <label class="l">LINEの表示名<i>必須</i></label><input name="contact" required placeholder="公開しません">
 <label class="l">メールアドレス<i>必須</i></label><input name="email" type="email" required autocomplete="email" inputmode="email" placeholder="公開しません">
 <div class="row2" style="grid-template-columns:1fr"><button class="btn sun">「探してます」を登録する</button></div>
-<div class="msg"></div></form></div>
+<div class="msg"></div></form></details>
 </div></section>
 
 <section id="trip"><div class="w">
