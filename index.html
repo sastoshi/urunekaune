@@ -281,7 +281,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <span class="tag">〜 いまだけ 〜</span><br>
 <h2><span class="mk">先行登録（無料・約1分）</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
 <p class="lead">サービス開始の前に、出品者と運び手を募集しています。登録後、LINEでご案内します。</p>
-<div class="card formbox"><form class="f" id="f">
+<details class="card formbox" id="entry-form" style="margin-top:18px;padding:18px"><summary style="font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:16px;color:var(--ocean)">🏄 先行登録する（無料・約1分）<span style="display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:12px;color:#4b6470;margin-top:2px">タップで記入フォームを開く</span></summary><form class="f" id="f" style="margin-top:10px">
 <div class="prog"><span class="on"></span><span></span></div>
 <div class="page on" data-p="1"><div class="meta">STEP 1 / 2　あなたについて</div>
 <div class="role r3"><label><input type="radio" name="type" value="出品" checked>🏄 売りたい</label><label><input type="radio" name="type" value="買い手">🔍 買いたい</label><label><input type="radio" name="type" value="運び手">🚐 運べる</label></div>
@@ -309,7 +309,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <div class="kyc">🪪 本人確認は、売る人・買う人・運ぶ人の全員にお願いしています。登録後にLINEで連絡先を確認し、受け渡しのときは身分証を提示してください（画像は保管しません）。運ぶ人は、確認が終わるまで運ぶ依頼をお送りしません。</div>
 <label class="agree"><input type="checkbox" required><span>利用の条件（手数料、7日で自動的に完了、運ぶ分担は実費の分担であること、代金の支払い方法は開始までに案内されること）に同意します</span></label>
 <div class="row2"><button type="button" class="btn wht" id="back">戻る</button><button class="btn sun">登録する</button></div></div>
-<div class="msg"></div></form></div>
+<div class="msg"></div></form></details>
 <p style="text-align:center;margin-top:18px"><a class="btn wht" href="sell.html" style="display:inline-block;width:auto;padding:10px 20px">📷 写真と説明を自分で作って出品する →</a></p>
 <p style="text-align:center;margin-top:10px;font-size:14px">ほしい板がまだ出ていない人は <a href="#naikana" style="font-weight:900;color:var(--ocean)">🔍 ナイカナ？「探してます」へ</a></p>
 </div></section>
@@ -323,7 +323,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <div class="want ex"><div class="wk">例）ミッドレングス 6'8〜7'2 探してます</div><div class="wm">容量 40L前後／湘南・千葉で受け取り希望／状態は小傷までOK</div><div class="wp">希望額 〜60,000円</div></div>
 </div>
 <p class="note" id="wantnote" style="text-align:center;margin-top:10px">いま載っている「探してます」は、運営が確認したものだけです。</p>
-<details class="card formbox" style="margin-top:18px;padding:18px"><summary style="font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:16px;color:var(--ocean)">🔍 「探してます」を登録する（無料）<span style="display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:12px;color:#4b6470;margin-top:2px">タップで記入フォームを開く</span></summary><form class="f" id="nf" style="margin-top:10px">
+<details class="card formbox" id="naikana-form" style="margin-top:18px;padding:18px"><summary style="font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:16px;color:var(--ocean)">🔍 「探してます」を登録する（無料）<span style="display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:12px;color:#4b6470;margin-top:2px">タップで記入フォームを開く</span></summary><form class="f" id="nf" style="margin-top:10px">
 <label class="l">ほしい板の種類<i>必須</i></label><select name="want_kind" required><option value="">選んでください</option><option>ショート</option><option>ミッドレングス</option><option>ファン</option><option>ロング</option><option>フィッシュ</option><option>ボディボード</option><option>なんでも</option></select>
 <label class="l">サイズの希望（長さ・幅・厚さ・容量）<i>必須</i></label><input name="want_size" required placeholder="例：6'8〜7'2、40L前後">
 <label class="l">希望額（円）<i>必須</i></label><input name="budget" type="number" inputmode="numeric" min="1000" required placeholder="例：60000">
@@ -341,7 +341,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <span class="tag">〜 運び手の方へ 〜</span><br>
 <h2><span class="mk">トリップ予定を登録（1回だけでもOK）</span><svg class="ul"><use href="#squig" width="100%" height="16"/></svg></h2>
 <p class="lead">「この日、ここへトリップに行くけど、持っていく板ある？」を、予定ごとに1回ずつ登録できます。合う板があれば、運営からLINEでご連絡します。</p>
-<div class="card formbox"><form class="f" id="tf">
+<details class="card formbox" id="trip-form" style="margin-top:18px;padding:18px"><summary style="font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:16px;color:var(--ocean)">📅 トリップ予定を登録する<span style="display:block;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;font-size:12px;color:#4b6470;margin-top:2px">タップで記入フォームを開く</span></summary><form class="f" id="tf" style="margin-top:10px">
 <label class="l">LINEの表示名<i>必須</i></label><input name="contact" required placeholder="運び手登録と同じ表示名">
 <label class="l">お名前<i>必須</i></label><input name="name" required autocomplete="name" placeholder="本名">
 <label class="l">日にち<i>必須</i></label><input name="trip_date" type="date" required>
@@ -353,7 +353,7 @@ footer{background:var(--ink);color:#cfe3ea;text-align:center;font-size:12px;padd
 <label class="l">ひとこと</label><textarea name="memo" rows="2" placeholder="例：ロングも積めます／午前中なら受け渡しOK"></textarea>
 <div class="kyc">🪪 運び手の登録がまだの方は、先に<a href="#entry" data-role="運び手">運び手の登録</a>をお願いします。本人確認が済むまで、運ぶ依頼はお送りしません。</div>
 <div class="row2" style="grid-template-columns:1fr"><button class="btn sun">トリップ予定を登録する</button></div>
-<div class="msg"></div></form></div>
+<div class="msg"></div></form></details>
 </div></section>
 
 <section><div class="w">
@@ -410,4 +410,9 @@ fetch('naikana.json').then(r=>r.ok?r.json():[]).then(list=>{
   const b=document.createElement('div');b.className='wm';b.textContent=[w.area,w.place,w.memo].filter(Boolean).join('／');
   const p=document.createElement('div');p.className='wp';p.textContent=w.budget?('希望額 〜'+Number(w.budget).toLocaleString()+'円'):'希望額 相談';
   c.append(a,b,p);box.append(c)});}).catch(()=>{});
+
+const formByHash={'#entry':'entry-form','#trip':'trip-form','#naikana':'naikana-form'};
+const openForm=()=>{const id=formByHash[location.hash];if(id)document.getElementById(id).open=true};
+document.querySelectorAll('a[href="#entry"],a[href="#trip"],a[href="#naikana"]').forEach(a=>a.addEventListener('click',()=>{const id=formByHash[a.getAttribute('href')];if(id)document.getElementById(id).open=true}));
+window.addEventListener('hashchange',openForm);openForm();
 </script></body></html>
